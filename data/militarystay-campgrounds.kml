@@ -1,0 +1,3641 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+  <Document>
+    <name>USMilTravel - US Military Lodging, FamCamps &amp; Resorts</name>
+    <description>Directory of 351 U.S. military campgrounds, FamCamps, MWR cabins, and DoD lodging. Last built: 2026-12-23.</description>
+    <Placemark>
+      <name>Key West Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Key West
+Phone: (305) 293-4432
+Hookups: 93 full-hookup sites and over 500 dry and camping sites across Sigsbee Park, Trumbo Point and Truman Annex.
+Source: https://www.navymwrkeywest.com/programs/670c3376-010c-4dc3-a080-cd52f68841af</description>
+      <address>Bldg. V-4113 Arthur Sawyer Drive, Sigsbee Park, Key West, FL 33040</address>
+      <Point><coordinates>-81.6917,24.5768,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Pelican Roost RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NS Mayport
+Phone: (904) 270-7808
+Hookups: 47 RV rental sites with 50/30-amp electric, water, sewer and cable TV; site assignment is by rig size and availability, not an individually selected site number.
+Source: https://www.navymwrmayport.com/programs/5003cca3-ba5a-44dd-af6b-5435e193860e</description>
+      <address>2062 Bon Homme Richard Street, Jacksonville, FL 32228</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Clear Creek RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Whiting Field
+Phone: (850) 623-7032
+Hookups: Electric, water and sewer at all 10 sites.
+Source: https://www.navymwrwhitingfield.com/programs/c162a301-72f4-44a3-8118-c75b9f5f9581</description>
+      <address>110 Magda Village Street, Milton, FL 32570</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Manatee Cove RV Park (NAS Jacksonville)</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Jacksonville
+Phone: (904) 542-5898
+Hookups: 39 full sites with sewer, water and electric. Three partial sites with water and electric.
+Source: https://www.navymwrjacksonville.com/programs/e50f4910-c6e4-4654-b3ed-6a6e61bfb681</description>
+      <address>MWR Recreational Lodging Office, Building 622, corner of Birmingham Avenue and Jason Street, Jacksonville, FL 32212</address>
+      <Point><coordinates>-81.6806,30.2358,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Oak Grove Park Pensacola</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NAS Pensacola
+Phone: (850) 607-5032
+Hookups: 51 full-hookup RV sites; the official page does not specify hookup components or rig limits.
+Source: https://www.navymwrpensacola.com/programs/c8f378a4-7c1d-4c89-b6fa-23c8c6354e17</description>
+      <address>Building 3696, Lighthouse Road, NAS Pensacola, Pensacola, FL 32508</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Panama City RV Park &amp; Cabins</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSA Panama City
+Phone: (850) 234-4402
+Hookups: Mainside: 21 RV sites (17 with water, electric, cable and sewer; 4 without sewer). Southside, a few miles from NSA Panama City: 24 full-hookup RV sites; operator does not list rig-length limits.
+Source: https://www.navymwrpanamacity.com/programs/83dae9cf-377a-4920-9537-dad2de3cce96</description>
+      <address>Recreational Lodging Office, Building 327, 101 Vernon Avenue, Panama City, FL 32407</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Eagle Hammock RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSB Kings Bay
+Phone: (912) 573-5262
+Hookups: Official MWR page lists 70 RV sites with 30/50-amp full hookups (water, sewer, electric and cable). The MWR page and official facility-inventory PDF differ on site count and layout; confirm inventory directly.
+Source: https://www.navymwrkingsbay.com/programs/c4353e59-afa4-4bb7-be62-0fcb74186d06</description>
+      <address>937 USS Daniel Webster Road, Kings Bay, GA 31547</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Barbers Point Beach Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: JB Pearl Harbor-Hickam
+Phone: +1 (808) 682-3085
+Source: https://get.dodlodging.net/propertys/Barbers-Point-Beach-Cottages</description>
+      <address>White Plains Beach Road, Building 1797, Oahu, HI</address>
+      <Point><coordinates>-157.9485,21.349,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>MWR Recreational Lodging - Barking Sands</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: PMRF Barking Sands
+Phone: +1 (808) 335-4697 / +1 (808) 335-4752
+Source: https://pmrf.greatlifehawaii.com/navy-getaways/beach-cottages-at-pmrf</description>
+      <address>Building 1293, Nohili Road, Barking Sands, HI 96752</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Great Lakes RV Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NS Great Lakes
+Phone: (847) 688-6763
+Hookups: Navy MWR lists 20 concrete electrical sites: 12 with 50-amp and 8 with 30-amp service; five additional 20-amp sites are available in summer. Navy Getaways describes partial hookups and lists 40-ft and 60-ft accommodation categories. Water/sewer hookups are not specified on these pages.
+Source: https://www.navymwrgreatlakes.com/programs/8bed3a80-f9d6-4211-a93d-cadb1a3e8dab</description>
+      <address>2910 Ziegemeier Street, Building 13, Great Lakes, IL 60088 (MWR Marina and Community Recreation Office / campground check-in)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake Greenwood Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NWS Crane
+Phone: (812) 854-1176
+Hookups: 35 full-hookup RV sites with water, sewer and 30- or 50-amp electric.
+Source: https://www.navymwrcrane.com/programs/0b93104b-99e7-41d2-861f-3b7caaede86c</description>
+      <address>300 Highway 361, NWS Crane</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Aviation Arbor RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS JRB New Orleans
+Phone: (504) 678-3500
+Hookups: 45 full-service RV sites with 20 x 40 ft concrete pads, water, sewer and 30/50-amp electrical service.
+Source: https://www.navymwrneworleans.com/programs/446857b9-0c4b-43f0-a20f-6d46b7529d0c</description>
+      <address>Rinard Road, Building 579A, New Orleans, LA 70143 (current MWR page). Navy Getaways page instead lists 400 Russell Ave, Building 579-A, Belle Chasse, LA 70037; confirm arrival address.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Great Pond Outdoor Adventure Center</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NSA Maine
+Phone: (207) 584-2000
+Hookups: Current MWR page lists 16 RV/tent sites, each with 30-amp electricity and water. The linked 2024 brochure says 11 RV/campsites; the official map depicts 18 numbered camping/RV sites. Confirm current site inventory directly.
+Source: https://www.navymwrportsmouthshipyard.com/programs/4d2ef246-5528-4fa9-8b2a-6126415c24bc</description>
+      <address>9 Dow Pines Road, Great Pond, ME 04408</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Annapolis Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSA Annapolis
+Phone: (410) 293-3906
+Hookups: Water and 30-amp power are listed. MWR also lists 20-amp outlets, while Navy Getaways specifies 30 amps only. Confirm the outlet for your assigned site.
+Source: https://www.navymwrannapolis.com/lodging/mwr-recreation-lodging-annapolis</description>
+      <address>NSA Annapolis, Annapolis, Maryland</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Goose Creek Campgrounds</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Patuxent River
+Phone: (301) 342-3573
+Hookups: 14 water-and-electric RV sites and 20 primitive sites for tents or small campers.
+Source: https://www.navymwrpaxriver.com/programs/6c5ed81d-dfa5-4c4d-b150-ca718c4534be</description>
+      <address>Goose Creek Campgrounds, 46970 Bauhof Road, Patuxent River, MD 20670 (same address listed for West Basin Marina/reservations); confirm campground directions.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>MWR Recreational Lodging - Solomons</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NRC Solomons
+Phone: (410) 326-2927
+Source: https://www.navymwrsolomons.com/programs/08515317-a51a-425e-a76e-f52c188b2f1e</description>
+      <address>13855 Solomons Island Road S, Solomons, MD 20688</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Shields RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NCBC Gulfport
+Phone: (228) 365-6550
+Hookups: Water, sewer and 20/30/50-amp electric at main and West Perimeter locations per MWR. Linked 2024 welcome booklet describes full hookups and concrete pads; confirm exact assigned-site service.
+Source: https://www.navymwrgulfport.com/programs/57527bde-b606-40cd-b96b-cdaba37ef0a8</description>
+      <address>535 Park Side Lane, Building 453, Gulfport, MS 39501 (office; main park off 9th Street north of Pass Road Gate; annex off West Perimeter Road)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fallon RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Fallon
+Phone: 1-855-YOUR-MWR (1-855-968-7697)
+Hookups: Full hookups with water, sewer and electricity.
+Source: https://fallon.navylifesw.com/programs/86b79b18-e464-4d34-b6e9-197fe3435b87</description>
+      <address>4755 Pasture Road, Building 393, Lahontan Drive, NAS Fallon, NV 89496</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Deer Run RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NWS Earle
+Phone: (732) 866-2448
+Hookups: 15 back-in full-hookup sites: water, sewer, 20/30/50-amp electric and Wi-Fi per current Earle MWR page.
+Source: https://www.navymwrearle.com/programs/c7f630d4-8b52-446a-9142-b49758bf3529</description>
+      <address>201 Highway 34, Building C-29, Colts Neck, NJ 07722 (MWR office/check-in)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Carr Point RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NS Newport
+Phone: (401) 841-2094
+Hookups: Water and electricity at six sites.
+Source: https://www.navymwrnewport.com/programs/28fabad3-c7f9-4bc1-bdca-467c94a79096</description>
+      <address>Burma Road, Naval Station Newport</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Midway RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSA Mid-South
+Phone: (901) 874-5496
+Hookups: 48 paved, full-hookup sites with 110V, 220V, 30A and 50A electric, water and sewer; concrete back-in pads, per current MWR page.
+Source: https://www.navymwrmidsouth.com/programs/55191f3b-36a4-4917-a1e9-62afe9748076</description>
+      <address>7742 Wasp Avenue, Building S-449, Millington, TN 38053</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Rockin’ K RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Kingsville
+Phone: (361) 516-6191
+Hookups: 25 RV sites: 5 pull-through; 30/50 amp hookups plus two standard outlets; full hookups with electric, water and sewer. Three tent camping areas are separately listed.
+Source: https://www.navymwrkingsville.com/programs/f06d1e88-ec4f-440e-8630-45c93151d24c</description>
+      <address>601 Nimitz Avenue, Building 3766, Kingsville, TX 78363 (MWR page). Navy Getaways page lists Building 3765; confirm check-in location.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>NAS Corpus Christi RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Corpus Christi
+Phone: (361) 961-1293
+Hookups: Two RV park areas (A and B); both have water, 30-amp/50-amp electric and sewer. Park B also has 12 dry sites without utilities. Tent and primitive sites offered; total RV/camp count not stated.
+Source: https://www.navymwrcorpuschristi.com/programs/7227acb2-87e6-48fe-bfb7-56973a9db972</description>
+      <address>NAS Corpus Christi RV Park Office, Building 4008, Skyray Drive, NAS Corpus Christi, TX</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Cheatham Annex Outdoors and Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NWS Yorktown
+Phone: (757) 887-7418
+Hookups: 50 RV sites with free water/electric hookups; concrete back-in slabs; 30/50 amp per 2026 official brochure. Dump station, bathhouse and coin laundry. Primitive tent sites have no water/electric; full-hookup tent sites also listed.
+Source: https://www.navylifema.com/programs/2d07f86f-f899-4437-bd06-07bc70e57176</description>
+      <address>4th Street, Building 236, Williamsburg, VA 23185</address>
+      <Point><coordinates>-76.6022,37.2883,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>JEB Little Creek Campground/RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: JEB Little Creek-Fort Story
+Phone: +1 (757) 462-7282
+Hookups: 45 full-hookup RV sites; primitive camping sites are also available (count not published).
+Source: https://www.navylifema.com/programs/f2afb693-330b-4f87-b3d2-f57906b100e4</description>
+      <address>1336 Amphibious Drive, Building 3540, Virginia Beach, VA 23459</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Ocean Pines RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Oceana
+Phone: (757) 417-7140
+Hookups: Ocean Pines lists full hookups with 20/30/50-amp power and describes sites for rigs of 40 feet or more. Confirm the usable length of your assigned site.
+Source: https://get.dodlodging.net/propertys/ocean-pines-rv-park</description>
+      <address>4160 Nimitz Drive, Virginia Beach, VA 23454</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Stewart Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSA Hampton Roads
+Phone: (757) 421-8250
+Hookups: Fourteen 40-foot back-in pads offer water and 30/50A electricity. Nine have sewer connections and five do not. Confirm usable vehicle length.
+Source: https://www.navymwrmidlant.com/programs/a6aa35a1-0487-49af-a134-3b5f81bd1e8a</description>
+      <address>NSA Hampton Roads, Chesapeake, Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Cliffside RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Whidbey Island
+Phone: (360) 257-2649
+Hookups: Full water, sewer and 30/50-amp electrical hookups on 20 × 40 ft pads.
+Source: https://cliffside.navylifepnw.com/accommodations</description>
+      <address>NAS Whidbey Island, Oak Harbor, Washington</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Jim Creek Recreation Area</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: Naval Radio Station Jim Creek
+Phone: (425) 304-5315
+Hookups: RV sites have electric, water and sewer and a 50 ft concrete slab.
+Source: https://jimcreek.navylifepnw.com/accommodations</description>
+      <address>21027 Jim Creek Road, Arlington, WA 98223</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lemoore RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Lemoore
+Phone: (559) 998-0850
+Hookups: Full water, electric and sewer hookups at 40 ft pull-through sites.
+Source: https://lemoore.navylifesw.com/programs/9273f30f-1842-4382-ab8a-e66a3cc50895</description>
+      <address>951 Hancock Circle, NAS Lemoore</address>
+      <Point><coordinates>-119.9522,36.3339,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Monterey Pines RV Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSA Monterey
+Phone: (831) 656-3161
+Hookups: Monterey lists 30-, 40- and 50-foot sites with 30A power. Of 38 sites, 30 have full hookups and eight have partial hookups. Confirm vehicle fit for the assigned site.
+Source: https://monterey.navylifesw.com/programs/26c59cfc-31b4-48f9-8570-00370259722a</description>
+      <address>1250 Garden Road, Monterey, CA</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Seabreeze RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NWS Seal Beach
+Phone: (562) 626-7892
+Source: https://sealbeach.navylifesw.com/programs/60b8e787-19e5-4230-8362-2770e9a3b3f4</description>
+      <address>Bldg. 35, Naval Weapons Station Seal Beach</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Sierra Vista RV Park (China Lake)</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAWS China Lake
+Phone: (855) 968-7697
+Hookups: Full hookups with 20/30/50-amp service.
+Source: https://chinalake.navylifesw.com/programs/24392718-809d-40a9-adac-54664a4ecfd8</description>
+      <address>Halsey Avenue, NAWS China Lake</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>North Island Beach Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NAS North Island
+Phone: (855) 968-7697
+Source: https://coronado.navylifesw.com/programs/0a55c96e-54e5-4df7-9f07-63cee39e53a7</description>
+      <address>Rogers Road, Bldg. 1401-A, NAS North Island</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Bellows Air Force Station Camper Cabins</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Air Force
+Installation: Bellows Air Force Station
+Phone: (808) 259-8080
+Source: https://bellowsafs.com/camper-cabins/</description>
+      <address>220 Tinker Rd., Waimānalo, HI 96795</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Seward Military Resort</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Fort Wainwright
+Phone: (907) 224-5559
+Hookups: 40 RV sites with water, 30/50-amp electric and cable. A dump station is on site.
+Source: https://www.sewardmilitaryresort.com/accommodations</description>
+      <address>2305 Dimond Boulevard, Seward, AK 99664</address>
+      <Point><coordinates>-149.4422,60.1042,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Destin Army Recreation Area</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: null
+Phone: (850) 837-6423
+Hookups: RV sites offer water, sewer and 30/50A service. Standard sites fit up to 32 ft, deluxe 38 ft, premium 40 ft and pull-through 45 ft including trailer.
+Source: https://benning.armymwr.com/destin</description>
+      <address>Destin, Florida</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake Tahoe Recreational Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Coast Guard Station Lake Tahoe
+Phone: (530) 583-4433
+Source: https://www.coastguardmwr.org/coast-guard-lodging</description>
+      <address>Coast Guard Station Lake Tahoe, Tahoe City, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Farish Recreation Area</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Air Force
+Installation: United States Air Force Academy
+Phone: +1 (719) 687-9098
+Source: https://usafasupport.com/farish-recreation-area-2/</description>
+      <address>12005 Rampart Range Road, Woodland Park, CO 80863</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>MacDill FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: MacDill Air Force Base
+Phone: +1 (813) 840-6919 / 6920
+Hookups: Full service: power, water and sewer. Partial: power and water. Dry camping also available.
+Source: https://macdillfss.com/famcamp/</description>
+      <address>9907 Marina Bay Drive, Building 612, MacDill AFB, FL 33621</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fairchild FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Fairchild Air Force Base
+Phone: (509) 244-3247 (camp host); (509) 247-5920 (Outdoor Recreation)
+Hookups: 48 RV sites; operator guide says water, 50-amp power and sewer at each site. Dry overflow is also listed.
+Source: https://fairchildfun.com/famcamp/</description>
+      <address>1310 W. El Paso Avenue, Fairchild AFB, WA 99011</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Dyess FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Dyess Air Force Base
+Phone: (325) 696-2402
+Hookups: 20/30/50 amp electric, water and sewer.
+Source: https://dyessfss.com/famcamp/</description>
+      <address>926 Louisiana, Dyess AFB, TX 79607</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Story Navy Getaways</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: JEB Little Creek-Fort Story
+Phone: (757) 422-7601
+Hookups: The Fort Story RV sites are listed at 30–40 ft with water and electricity.
+Source: https://get.dodlodging.net/propertys/Getaways-Fort-Story--67th-Street-Townhouses</description>
+      <address>JEB Little Creek-Fort Story, Virginia Beach, Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Gateway Inns &amp; Suites Naval Base San Diego</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base San Diego
+Phone: (619) 556-8672
+Source: https://ngis.dodlodging.net/propertys/San-Diego-NB</description>
+      <address>2450 McHugh St., Bldg. 3362, Donnelly Hall, San Diego, CA 92136</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Belvoir Travel Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Belvoir
+Phone: (703) 805-3081
+Hookups: 52 concrete RV sites are 40 feet long. Both pull-in and back-in layouts are available. Confirm usable length with the park.
+Source: https://www.armymwr.com/index.php?cID=7839</description>
+      <address>Fort Belvoir, Fort Belvoir, Virginia</address>
+      <Point><coordinates>-77.1542,38.7189,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camp Carlson Campgrounds</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Knox
+Phone: (502) 624-4836
+Source: https://knox.armymwr.com/programs/carlson-campgrounds</description>
+      <address>Fort Knox, Kentucky</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Pine View Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort McCoy
+Phone: +1 (502) 898-3517
+Source: https://mccoy.armymwr.com/programs/pine-view-campground</description>
+      <address>West J St, Fort McCoy, WI 54656</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Remington Park RV Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Drum
+Phone: (315) 774-7331
+Hookups: Full hookups at each site: 20-, 30-, or 50-amp power, water and sewer. Operator says sites accommodate large and small campers; exact dimensions are not published.
+Source: https://drum.armymwr.com/directory/35/leisure-travel-and-tickets</description>
+      <address>11430 Pech River Road, Fort Drum, NY 13602</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Peregrine Pines FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: United States Air Force Academy
+Phone: +1 (719) 333-4980
+Hookups: Full hookup RV sites with 30/50 amp electric, water, and sewer. Tent sites also available.
+Source: https://usafasupport.com/famcamp/</description>
+      <address>9022 Peregrine Pines Road, USAF Academy, CO 80840</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake Elmer Thomas Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Sill
+Phone: (580) 574-4667
+Source: https://sill.armymwr.com/programs/letra</description>
+      <address>7463 Deer Creek Canyon Road, Fort Sill, OK 73503</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Bliss RV Park and Family Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Bliss
+Phone: +1 (915) 568-0106
+Hookups: 133 pull-through full-hookup sites with electricity, water and sewer.
+Source: https://bliss.armymwr.com/programs/rv-park-and-family-campground</description>
+      <address>4130 Ellerthorpe Avenue, Fort Bliss, TX 79904</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Round Pond Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: United States Military Academy
+Phone: +1 (315) 774-9524
+Hookups: RV sites: water and 30/50-amp electric; back-in only. Pop-up sites: two with water/30-amp electric and two without utilities. Tent sites are primitive/no utilities. RV and pop-up site assignment is by camper size; specific sites are not reserved. The 2026 seasonal lottery packet limits vehicles over 35 feet to seasonal sites 22, 25 and 26. Ask about the next season before applying.
+Source: https://westpoint.armymwr.com/programs/round-pond-recreation-area</description>
+      <address>1348 Round Pond Road, Building 1348, West Point, NY 10996</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Easter Posey Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Redstone Arsenal
+Phone: (256) 876-4868
+Hookups: The Redstone MWR page says each of the 23 Easter Posey sites has water and electricity; it lists a sewage dump station at the northwest corner of Buxton and Shields Road.
+Source: https://redstone.armymwr.com/programs/outdoor-recreation/rv-park-and-camp</description>
+      <address>Along Shields Road, Redstone Arsenal, AL 35898</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake Tholocco Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Fort Rucker
+Phone: +1 (334) 255-4234
+Hookups: Engineer Beach RV Park: 18 long-term and 30 short-term sites with 40-foot concrete slabs, water, and 25/30/50-amp hookups; 4 tent sites and 1 yurt.
+Source: https://rucker.armymwr.com/programs/lake-tholocco-lodging</description>
+      <address>Lakeshore Drive, Building 24122, Fort Rucker, AL 36362</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Black Spruce Travel Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Joint Base Elmendorf-Richardson
+Phone: (907) 552-2023
+Source: https://jberlife.com/outdoor-recreation/</description>
+      <address>Joint Base Elmendorf-Richardson, Alaska</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Glass Park RV Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Wainwright
+Phone: +1 (907) 361-6350
+Source: https://wainwright.armymwr.com/programs/glass-park-rv-campground</description>
+      <address>Glass Park Drive, Fort Wainwright, Alaska 99703</address>
+      <Point><coordinates>-149.4422,60.1042,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Valdez Glacier Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Greely
+Phone: +1 (907) 873-4795
+Source: https://www.valdezak.gov/657/Campgrounds</description>
+      <address>3 miles down Airport Road, Valdez, AK 99686</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Apache Flats RV Resort</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Huachuca
+Phone: +1 (520) 533-1335
+Hookups: Concrete pads measure 18 feet wide by 55 feet long. Ask Apache Flats how much space is usable with your slide-outs and tow vehicle.
+Source: https://huachuca.armymwr.com/programs/apache-flats-rv-resort</description>
+      <address>650 Clarkson Road, Building 30212, Fort Huachuca, AZ 85613</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Desert Breeze Travel Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Yuma Proving Ground
+Phone: +1 (928) 328-3989
+Source: https://yuma.armymwr.com/programs/desert-breeze-travel-cam</description>
+      <address>301 C St, Building 300, Yuma, AZ 85365</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Irwin RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Irwin
+Phone: (760) 380-4327
+Source: https://irwin.armymwr.com/programs/outdoor-recreation</description>
+      <address>Fort Irwin, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Hunter Liggett Primitive Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Hunter Liggett
+Phone: (831) 386-2406
+Hookups: Sites 1 and 2 have water and electrical hookups; primitive sites 1–27 and an overflow area are also listed.
+Source: https://hunterliggett.armymwr.com/programs/outdoor-recreation</description>
+      <address>Outdoor Recreation, Building 287 Infantry Road, Jolon, CA 93928 (office)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Hale</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Carson
+Phone: (719) 526-6590
+Hookups: 50 pull-through RV pads with full hookups. Confirm the amperage for your assigned pad.
+Source: https://carson.armymwr.com/camp-hale</description>
+      <address>Fort Carson, Colorado</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Pointes West Army Resort</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Fort Gordon
+Phone: +1 (706) 541-1057
+Hookups: Army MWR lists lakefront sites with full hookups and semi hookups; site-level utility details are not published.
+Source: https://gordon.armymwr.com/programs/pointes-west</description>
+      <address>6703 Washington Road, Appling, GA 30802</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Leitner Lake Recreation Complex</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Gordon
+Phone: (706) 791-5078
+Source: https://gordon.armymwr.com/programs/leitner-lake-recreation-complex</description>
+      <address>Fort Gordon, Georgia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Uchee Creek Campground &amp; Marina</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Benning
+Phone: +1 (706) 545-4053 / 2063
+Source: https://benning.armymwr.com/ucheecreekcampground</description>
+      <address>7 Uchee Creek Road, Fort Mitchell, AL 36856</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Holbrook Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Stewart
+Phone: +1 (912) 435-8213 / 8205
+Hookups: RV sites 1–19 have water and power. Sites 20–30 have full hookups. A dump station serves the campground.
+Source: https://stewarthunter.armymwr.com/programs/outdoor-recreation-centers-fs-haaf/fort-stewart-outdoor-recreation</description>
+      <address>Route 144, Fort Stewart, GA 31314</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lotts Island Campground &amp; Marina</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Hunter Army Airfield
+Phone: +1 (571) 801-5851
+Hookups: 15 full-hookup RV sites; 5 primitive RV sites and 5 primitive tent sites.
+Source: https://stewarthunter.armymwr.com/programs/outdoor-recreation-centers-fs-haaf</description>
+      <address>Hunter Army Airfield, Georgia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Kilauea Military Camp (KMC)</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Kilauea Military Camp
+Phone: +1 (808) 967-8333
+Source: https://www.kilaueamilitarycamp.com/your-stay/faq</description>
+      <address>99-252 Crater Rim Drive, Hawaii Volcanoes National Park, HI 96718</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Pililaau Army Recreation Center (PARC)</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: US Army Garrison Hawaii
+Phone: +1 (808) 696-4158
+Source: https://hawaii.armymwr.com/programs/pillar-army-recreation-center-parc/lodging-rates-and-reservations</description>
+      <address>85-010 Army Street, Waianae, HI 96792</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Eagles Rest RV Park &amp; Fletcher’s Fork RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Campbell
+Phone: (270) 798-2629
+Source: https://campbell.armymwr.com/programs/camping</description>
+      <address>Fort Campbell, Kentucky</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Shore Park Travel Camp &amp; Marylander RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Aberdeen Proving Ground
+Phone: (410) 278-5789
+Hookups: 24 back-in spaces have 40-foot concrete pads and 11 have 60-foot pads. Both groups offer water, sewer and electricity. Confirm the assigned pad before towing.
+Source: https://aberdeen.armymwr.com/programs/campgrounds</description>
+      <address>Aberdeen Proving Ground, Maryland</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Meade RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Meade
+Phone: +1 (301) 677-6196
+Source: https://meade.armymwr.com/programs/camp-meade-rv-park</description>
+      <address>2300 Wilson Street, Building 2300, Fort Meade, MD 20755</address>
+      <Point><coordinates>-76.73083333333334,39.099722222222226,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>WSMR RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: White Sands Missile Range
+Phone: (575) 678-1713
+Hookups: Camper and pull-through sites have 15/30/50A power, sewer and water. Overflow has electricity only.
+Source: https://whitesands.armymwr.com/programs/outdoor-recreation</description>
+      <address>White Sands Missile Range, New Mexico</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake Frederick Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: West Point
+Phone: (315) 774-9483
+Source: https://westpoint.armymwr.com/programs/lake-frederick-recreation-area</description>
+      <address>West Point, New York</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Murphy&apos;s Meadow Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: McAlester Army Ammunition Plant
+Phone: +1 (918) 420-7484
+Hookups: Choose water and electricity with or without a sewer connection. Primitive sites are for tents only.
+Source: https://mcalester.armymwr.com/programs/murphys-meadow-camp-grounds</description>
+      <address>1 C Tree Road, Building 711, McAlester, OK 74501-9002</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Cedar Park Camping Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: McAlester Army Ammunition Plant
+Phone: +1 (918) 420-7484
+Hookups: Water, sewer and electricity; the price table specifies a 50-amp campsite-only option.
+Source: https://mcalester.armymwr.com/programs/cedar-park-camping-area</description>
+      <address>1 C Tree Road, Building 711, McAlester, OK 74501-9002</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Belton Lake Outdoor Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Hood
+Phone: (254) 287-2523
+Source: https://hood.armymwr.com/programs/belton-lake-outdoor-recreation-area1</description>
+      <address>Fort Hood, Texas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Montague Travel Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Hood
+Phone: (254) 288-9926
+Hookups: 16 pull-through and 66 back-in sites with 20/30/50A electrical service, water and sewer.
+Source: https://hood.armymwr.com/programs/montague-travel-camp</description>
+      <address>Fort Hood, Texas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>JBSA Recreation Park at Canyon Lake</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Joint Base San Antonio
+Phone: (830) 964-3576
+Source: https://jbsatoday.com/recreation-park-canyon-lake/</description>
+      <address>Joint Base San Antonio, Texas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Red River Army Depot Cabins and Campground</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Red River Army Depot
+Phone: (903) 334-2688
+Source: https://redriver.armymwr.com/programs/rentals-lodging-1</description>
+      <address>Red River Army Depot, Texas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lackland FAM Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Joint Base San Antonio
+Phone: (210) 671-5179
+Source: https://jbsatoday.com/rv-parks/</description>
+      <address>Joint Base San Antonio, Texas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coyote Run Campground &amp; RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Dugway Proving Ground
+Phone: +1 (435) 831-2705
+Source: https://dugway.armymwr.com/programs/coyote-run-rv-park-and-campground</description>
+      <address>5109 Valdez Circle, Building 6718, Dugway, UT 84022</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Deseret Reservoir Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Tooele Army Depot
+Phone: (435) 833-3100
+Hookups: Four full-hookup campsites have a shaded picnic table and grill. The other sites are four primitive campsites and three tent sites.
+Source: https://tooele.armymwr.com/programs/deseret-reservoir-recreation-area</description>
+      <address>Tooele Army Depot, Utah</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Whitetail RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort A.P. Hill
+Phone: +1 (804) 633-8244
+Hookups: Water, sewer and 20/30/50A electricity. Ask about back-in or pull-through availability because the published counts differ.
+Source: https://aphill.armymwr.com/programs/whitetail-rv-park</description>
+      <address>18616 A.P. Hill Drive, Building 390, Fort A.P. Hill, VA 22427</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>JBLM Holiday Park and FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: (253) 982-5488
+Source: https://jblm.armymwr.com/programs/travel-camp-and-cabins</description>
+      <address>Joint Base Lewis-McChord, Washington</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Admiral Baker RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: Naval Base San Diego
+Phone: (619) 487-0019
+Source: https://sandiego.navylifesw.com/programs/d8543484-94cf-40a5-a6d5-16ab808061dc</description>
+      <address>Naval Base San Diego, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Bay View Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: Naval Base San Diego
+Phone: 1-855-968-7697
+Source: https://pointloma.navylifesw.com/programs/8fc39358-39d9-419a-b049-276520b545fa</description>
+      <address>Chauncey Road, Building 606, San Diego, CA 92147</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Blue Angel Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Pensacola
+Phone: (850) 390-6133
+Source: https://www.navymwrpensacola.com/programs/cb985317-0522-4f8f-9bd3-56b0f1051cbd</description>
+      <address>NAS Pensacola, Florida</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Cottages at Dam Neck</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NAS Oceana
+Phone: (757) 492-7053
+Source: https://www.navymwrmidlant.com/programs/037da0fc-6c54-41b1-b431-30def6f0246a</description>
+      <address>NAS Oceana, Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Cottages at Glen Eagle</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NSA Mid-South
+Phone: 901-874-5496
+Source: https://get.dodlodging.net/propertys/Mid-South-Cottages-and-RV-Parks</description>
+      <address>NSA Mid-South, north side near Glen Eagle Golf Course, Millington, TN 38053</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Deer Run Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NWS Earle
+Phone: (732) 866-2448
+Source: https://www.navymwrearle.com/programs/9d809e82-a114-4142-9581-7770452fd50e</description>
+      <address>NWS Earle, New Jersey</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fairways RV Resort</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: Naval Base Ventura County
+Phone: (805) 982-6123
+Hookups: Fairways has 85 pull-through sites with water, sewer and electricity. The resort lists a 40-foot RV limit.
+Source: https://ventura.navylifesw.com/programs/c1378109-959e-4777-a3ad-d47321ba5ac6</description>
+      <address>Naval Base Ventura County, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fiddler’s Cove Marina &amp; RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: Naval Base Coronado
+Phone: (619) 522-8680
+Source: https://coronado.navylifesw.com/programs/5d8f74be-8c0d-4c5c-b213-65fff25c50a8</description>
+      <address>Naval Base Coronado, California</address>
+      <Point><coordinates>-117.1406,32.6289,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Heritage Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NAS Jacksonville
+Phone: (904) 542-3227
+Source: https://www.navymwrjacksonville.com/programs/3afe1cf5-9b75-4cb8-9f89-845ff1d12e6d</description>
+      <address>NAS Jacksonville, Florida</address>
+      <Point><coordinates>-81.6806,30.2358,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Key West Vacation Rentals</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NAS Key West
+Phone: (305) 293-5000
+Source: https://www.navymwrkeywest.com/programs/a6dbe3f2-7b0c-4f61-bfbc-a10c406bc921</description>
+      <address>NAS Key West, Florida</address>
+      <Point><coordinates>-81.6917,24.5768,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Manor on Attu</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NSA Mid-South
+Phone: 901-874-5496
+Source: https://www.navymwr.org/programs/mwr-recreational-lodging</description>
+      <address>NSA Mid-South north side, near Navy Lodge (approximate placement from official MWR map)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Annapolis MWR Recreational Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NSA Annapolis
+Phone: (410) 293-3906
+Source: https://www.navymwrannapolis.com/programs/a58036d6-2bc8-4c32-a62e-cd5a86b60269</description>
+      <address>2 Truxtun Rd, Annapolis, MD 21402 (MWR page contact address; lodging products are at separate locations)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Pacific Beach MWR Recreational Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: Naval Base Kitsap
+Phone: (360) 276-4414
+Source: https://pacbeach.navylifepnw.com/policies</description>
+      <address>Naval Base Kitsap, Washington</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lake Site Allatoona</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NSB Kings Bay
+Phone: 770-974-6309
+Hookups: 30/50-amp partial hookups with water and electric; dump station onsite
+Source: https://www.navymwrkingsbay.com/programs/1e13843e-9f06-4f8d-9000-8dc3f5280221</description>
+      <address>166 Sandtown Road, Cartersville, GA 30121</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Osprey Cove RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NS Mayport
+Phone: (904) 270-7808
+Hookups: Water, sewer, 50-amp electric
+Source: https://www.navymwrmayport.com/programs/2323136d-e5cd-4a1e-bf28-cf2da420521c</description>
+      <address>2285 England Court East, Jacksonville, FL 32228</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Osprey Cove Vacation Rental Cabins</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: NS Mayport
+Phone: (904) 270-7808
+Source: https://www.navymwrmayport.com/programs/d2fb6e42-fc0b-4618-8e28-6d0e0c08e20a</description>
+      <address>NS Mayport, Florida</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Point Mugu Beach Hotel &amp; RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: Naval Base Ventura County
+Phone: (805) 989-8407
+Hookups: Point Mugu lists the RV park as closed for renovations without a reopening date. It describes 85 back-in sites for RVs up to 40 feet. Confirm reopening and sewer availability before towing in.
+Source: https://ventura.navylifesw.com/programs/6342df23-5889-4921-88b7-1d5c0a7e2cbc</description>
+      <address>Naval Base Ventura County, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Sea Mist RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Navy
+Installation: NAS Oceana
+Phone: (757) 492-7545
+Hookups: The Sea Mist brochure lists 61 full-hookup RV sites with 20/30/50A power.
+Source: https://www.navymwroceanadamneck.com/programs/56c6fe8e-366f-47ec-bdd1-d27a276e3ccd</description>
+      <address>NAS Oceana, Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard Academy Guest Housing</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: U.S. Coast Guard Academy
+Phone: (860) 444-8664
+Source: https://uscga.edu/about/campus-services/</description>
+      <address>U.S. Coast Guard Academy, Connecticut</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>MWR Cape Cod Lodging</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Base Cape Cod
+Phone: (508) 968-6461
+Source: https://mwrcapecod.com/facilities/mwr-lodging/</description>
+      <address>Base Cape Cod, Massachusetts</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard MWR Lodging in Frankfort</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Coast Guard Station Frankfort
+Phone: (616) 215-8022
+Source: https://www.coastguardmwr.org/coast-guard-lodging</description>
+      <address>Coast Guard Station Frankfort, Frankfort, Michigan</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard MWR Lodging in Cape May</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Training Center Cape May
+Phone: (609) 898-6922
+Source: https://www.forcecom.uscg.mil/Our-Organization/FORCECOM-UNITS/TraCen-Cape-May/Visitor-Services/Guest-Quarters/</description>
+      <address>Training Center Cape May, New Jersey</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard MWR Lodging in Sea Isle City</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Coast Guard Sector Delaware Bay
+Phone: (609) 263-3722
+Source: https://www.atlanticarea.uscg.mil/Our-Organization/District-5/District-Units/Air-Station-Atlantic-City/MWR/Townsend-Inlet-Recreational-Facility/</description>
+      <address>Coast Guard Sector Delaware Bay, New Jersey</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard MWR Lodging in Petaluma</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Training Center Petaluma
+Phone: (707) 765-7248
+Source: https://www.forcecom.uscg.mil/Our-Organization/FORCECOM-UNITS/TraCen-Petaluma/Base-Services/Morale-Well-Being-and-Recreation/</description>
+      <address>Training Center Petaluma, California</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Coast Guard MWR Lodging in Kodiak</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Base Kodiak
+Phone: (907) 487-5446
+Source: https://www.coastguardmwr.org/coast-guard-lodging</description>
+      <address>Base Kodiak, Alaska</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Little Rock AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Little Rock AFB
+Phone: (501) 987-3365
+Hookups: 36 full-hookup sites with 30/50A power, water and sewer.
+Source: https://rockinattherock.com/famcamp/</description>
+      <address>Little Rock AFB, Arkansas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Dover AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Dover AFB
+Phone: +1 (302) 677-3959
+Hookups: 10 RV sites with 30/50-amp electric, water and sewer; dry-camping overflow without utilities is allowed only when all 10 regular sites are occupied.
+Source: https://doverfss.com/outdoor-recreation/</description>
+      <address>FamCamp at south end of Dover AFB, Delaware (Outdoor Recreation office: 475 Chevron Avenue, Dover AFB, DE 19902)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Mountain Home AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Mountain Home AFB
+Phone: 208-828-6297
+Source: https://mountainhomefss.com/famcamp/</description>
+      <address>Falcon St, Mountain Home AFB, ID</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Dodge Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Army National Guard
+Installation: Camp Dodge
+Phone: +1 (515) 252-4238
+Source: https://www.iowanationalguard.com/l/</description>
+      <address>7105 NW 70th Avenue, Building 3395 / PT-01, Johnston, IA 50131</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>McConnell AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: McConnell AFB
+Phone: (316) 759-4435
+Hookups: FamCamp 1 has 20 full-hookup RV sites. FamCamp 2 has 10 partial-hookup sites.
+Source: https://refuelmcconnell.com/outdoor-recreation-center/</description>
+      <address>McConnell AFB, Kansas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Deparcq Woods Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Ripley
+Phone: (320) 616-3140
+Source: https://mn.gov/mnng/camp-ripley/morale-welfare-and-recreation/</description>
+      <address>Camp Ripley, Minnesota</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Lake of the Ozarks Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Leonard Wood
+Phone: +1 (573) 346-5640
+Source: https://leonardwood.armymwr.com/programs/lake-ozarks-recreation-area-lora</description>
+      <address>789 Olney Circle, Linn Creek, MO 65052</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Malmstrom AFB Annex FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Malmstrom AFB
+Phone: (406) 731-2224
+Hookups: The Annex lists 30A power, water and sewer on full-hookup sites. Sites 25–29 offer electricity and water only. Gateway is a separate campground with different utilities.
+Source: https://341fss.com/famcamp/</description>
+      <address>Malmstrom AFB, Montana</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Offutt AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Offutt AFB
+Phone: +1 (402) 294-4049
+Hookups: 40 full-hookup RV sites with individual sewer, water and electric: sites 1–10 are 30 amp; sites 11–40 are 30/50 amp. Six dry-camping sites (41–46) have no services.
+Source: https://offutt55fss.com/offutt-base-lake/</description>
+      <address>13345 Harlan Lewis Road, Offutt AFB, NE 68113 (Base Lake recreation area, east of the base)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Seymour Johnson AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Seymour Johnson AFB
+Phone: (919) 722-1104
+Source: https://sjfss.com/famcamp/</description>
+      <address>Seymour Johnson AFB, North Carolina</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Minot AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Minot AFB
+Phone: (701) 723-3648
+Source: https://5thforcesupport.com/outdoor-recreation/</description>
+      <address>Outdoor Recreation, 146 Missile Avenue, Minot AFB, ND (office; campground address not separately published)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Wright-Patterson AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Wright-Patterson AFB
+Phone: (937) 271-2535
+Source: https://wrightpattfss.com/famcamp/</description>
+      <address>Wright-Patterson AFB, Ohio</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Rilea Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Rilea
+Phone: (971) 355-4500
+Hookups: Camp Rilea lists 10 full-hookup sites with water, sewer and 30/50-amp electricity. Eight power-only sites offer 20/30 amps. One RV and a maximum of two vehicles per site, counting boats and trailers.
+Source: https://www.oregon.gov/omd/bservice/pages/reserve-lodging-and-rv-spaces.aspx</description>
+      <address>Camp Rilea, Oregon</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Tobyhanna Army Depot Villas</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Tobyhanna Army Depot
+Phone: 570-615-6343
+Hookups: Full hookups listed for 6 vacation villas and 16 business villas/suites
+Source: https://www.armymwr.com/programs-and-services/outdoor-recreation/camping-rv-parks/pennsylvania</description>
+      <address>11 Hap Arnold Boulevard, Building 34, Coolbaugh Township, PA 18466</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Charleston Air Base FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Joint Base Lindsey Graham
+Phone: (843) 963-1732
+Source: https://afoutdoors.com/famcamp/</description>
+      <address>Joint Base Lindsey Graham, South Carolina</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Ellsworth AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Ellsworth AFB
+Phone: 605-385-6699
+Hookups: All 51 sites have water, sewer and 30/50A power. Pull-through pads are 70 feet long and back-in pads range from 51 to 68 feet. Confirm usable rig length separately.
+Source: https://ellsworthfss.com/fam-camp/</description>
+      <address>Ellsworth AFB, South Dakota</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Dawson Event Center Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Army National Guard
+Installation: Camp Dawson
+Phone: (304) 791-7002
+Source: https://campdawsoneventcenter.org/visitor-info/</description>
+      <address>Camp Dawson, West Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Wrangler Bunkhouse Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: F.E. Warren AFB
+Phone: (307) 773-2944
+Source: https://funatwarren.com/wrangler-bunkhouse-lodging/</description>
+      <address>110 East Plaza, F.E. Warren AFB, WY</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Holloman AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Holloman AFB
+Phone: (575) 572-5369
+Hookups: Full-hookup sites offer 30- and 50-amp electrical service, water and sewer. Dry camping is also offered.
+Source: https://49fss.com/famcamp/</description>
+      <address>2059 Mesquite Road, Building 7, Holloman AFB, NM</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Scott AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Scott AFB
+Phone: 618-256-2067
+Source: https://375fss.com/outdoor-recreation/</description>
+      <address>3176 East Dr, Scott AFB, IL 62225</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>New Boston Outdoor Recreation Cabins</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Space Force
+Installation: New Boston Space Force Station
+Phone: 603-471-2452
+Source: https://50fss.com/new-boston-outdoor-rec/</description>
+      <address>Outdoor Recreation office: 317 Chestnut Hill Rd, New Boston, NH 03070</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>New Boston Primitive Campsites</name>
+      <description>Type: FamCamp / RV Park
+Branch: Space Force
+Installation: New Boston Space Force Station
+Phone: 603-471-2452
+Hookups: No electricity or drinking water. Portable toilets are available from mid-May through September.
+Source: https://50fss.com/new-boston-outdoor-rec/</description>
+      <address>Outdoor Recreation office: 317 Chestnut Hill Rd, New Boston, NH 03070</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Smith Lake Army Travel Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Bragg
+Phone: 910-396-5979
+Hookups: Full sites have water, electricity and sewer. Partial back-in sites have water and electricity only.
+Source: https://bragg.armymwr.com/programs/smith-lake-recreation-area</description>
+      <address>Fort Bragg, North Carolina</address>
+      <Point><coordinates>-78.920064,35.131837,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Weston Lake Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Jackson
+Phone: 803-751-5253
+Hookups: Back-in sites with water, sewer and 30/50 amp electric.
+Source: https://jackson.armymwr.com/programs/weston-lake</description>
+      <address>Fort Jackson, South Carolina</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Toledo Bend Army Recreation Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Polk
+Phone: +1 (318) 565-4235 / 4484
+Source: https://polk.armymwr.com/programs/toledo-bend-army-recreation-park</description>
+      <address>1310 Army Recreation Road, Florien, LA 71429</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Eustis Travel Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Joint Base
+Installation: Joint Base Langley-Eustis
+Phone: (757) 878-2610
+Hookups: The 15 gravel campsites have electricity, water and sewer connections.
+Source: https://www.armymwr.com/programs-and-services/outdoor-recreation/camping-rv-parks/virginia</description>
+      <address>Joint Base Langley-Eustis, Virginia</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Falcon’s Nest FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Shaw AFB
+Phone: 803-895-0450
+Hookups: All 30 RV spaces are back-in with water, sewer and 30/50A service. Six are short-stay and 24 are long-term.
+Source: https://shaw20fss.com/falcons-nest-famcamp/</description>
+      <address>Shaw AFB, South Carolina</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Barksdale AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Barksdale AFB
+Phone: (318) 456-2679
+Hookups: Barksdale lists 62 sites for camping trailers from 7 to 45 feet, with water, sewer and 20/30/50-amp power.
+Source: https://barksdalelife.com/famcamp/</description>
+      <address>Barksdale AFB, Louisiana</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Keesler AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Keesler AFB
+Phone: (228) 377-9050
+Source: https://keesler81fss.com/famcamp/</description>
+      <address>Keesler AFB, Mississippi</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Arnold AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Arnold AFB
+Phone: (931) 454-6084
+Source: https://arnoldafbservices.com/outdoor-recreation/</description>
+      <address>Arnold AFB, Tennessee</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Hurlburt Field FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Hurlburt Field
+Phone: (850) 797-0103
+Hookups: The 48 RV sites have sewer, water and 30/50-amp power.
+Source: https://myhurlburt.com/famcamp/</description>
+      <address>Hurlburt Field, Florida</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Tyndall AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Tyndall AFB
+Phone: 850-283-2245
+Hookups: All 118 RV spaces have water, sewer and 20/30/50A service. The 100 concrete pads include cable TV. The 18 gravel overflow sites do not.
+Source: https://tyndallfss.com/fam-camp/</description>
+      <address>101 Fam Camp Road, Tyndall AFB, FL 32403</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Luke AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Luke AFB
+Phone: (623) 856-4891
+Hookups: Luke lists 10-by-60-foot sites and four accessible 20-by-60-foot sites requiring an ADA plate or placard. Confirm usable length for your RV and tow vehicle.
+Source: https://56fss.com/famcamp/</description>
+      <address>1561 Thunderbird Street, Luke AFB, AZ 85307</address>
+      <Point><coordinates>-112.3831,33.535,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Desert Eagle RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Nellis AFB
+Phone: 702-643-3060
+Hookups: 222 full-hookup sites and four partial-hookup sites.
+Source: https://nellis99fss.com/directory/</description>
+      <address>4907 Fam Camp Drive, Building 2889, Nellis AFB, NV</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Grand Forks AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Grand Forks AFB
+Phone: (701) 747-3688
+Hookups: All RV sites are back-in with 30/50A power, water and sewer.
+Source: https://grandforks319fss.com/famcamp/</description>
+      <address>Grand Forks AFB, North Dakota</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Fort Riley RV Park and Family Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Fort Riley
+Phone: (785) 239-2363
+Hookups: Full hookups (as summarized on the current official Fort Riley MWR recreation page)
+Source: https://riley.armymwr.com/recreation</description>
+      <address>Fort Riley, Fort Riley, Kansas</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Grayling Trailer Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Grayling
+Hookups: Army MWR lists 50 RV spaces with water, electricity and sewer and 20 with water and electricity. Ten tent spaces are listed separately.
+Source: https://www.armymwr.com/programs-and-services/outdoor-recreation/camping-rv-parks/michigan</description>
+      <address>Camp Grayling, Michigan</address>
+      <Point><coordinates>-84.7861,44.6625,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Indiantown Gap Temporary Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Army National Guard
+Installation: Fort Indiantown Gap
+Phone: (717) 861-2512
+Source: https://www.ftig.ng.mil/Garrison/Temporary-Lodging/</description>
+      <address>Fort Indiantown Gap, Pennsylvania</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Boneyard Vista FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Davis-Monthan AFB
+Phone: (520) 747-9144
+Hookups: 197 full-hookup sites with water, sewer and 20/30/50A service. Tent and dry spaces have no hookups.
+Source: https://dmforcesupport.com/boneyard-vista/</description>
+      <address>6170 East Quijota Boulevard, Building 6015, Tucson, AZ 85707</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Shades of Green on Walt Disney World Resort</name>
+      <description>Type: Military Resort (AFRC)
+Branch: Army
+Installation: Armed Forces Recreation Center (AFRC)
+Phone: (407) 824-3400
+Source: https://www.shadesofgreen.org</description>
+      <address>1950 W. Magnolia Creek Dr., Lake Buena Vista, FL 32830</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Hale Koa Hotel</name>
+      <description>Type: Military Resort (AFRC)
+Branch: Army
+Installation: Fort DeRussy Armed Forces Recreation Center
+Phone: 1-800-367-6027 / (808) 955-0555
+Source: https://www.halekoa.com/about-hale-koa-hotel/faq</description>
+      <address>2055 Kalia Road, Honolulu, HI 96815</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Edelweiss Lodge and Resort</name>
+      <description>Type: Military Resort (AFRC)
+Branch: Army
+Installation: Armed Forces Recreation Center Europe
+Phone: +49 (0) 8821-9440
+Hookups: Vacation cabins and resort rooms. Campground with seasonal RV sites available on adjacent Alpine grounds.
+Source: https://www.edelweisslodgeandresort.com/about-elr/faq</description>
+      <address>Kreuzeckweg 2–6, 82467 Garmisch-Partenkirchen, Germany</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Dragon Hill Lodge</name>
+      <description>Type: Military Resort (AFRC)
+Branch: Army
+Installation: Yongsan Garrison (USFK)
+Phone: (82-2) 790-0016 ext. 1
+Source: https://www.dragonhilllodge.com/about-dragon-hill-lodge/faqs</description>
+      <address>Yongsan District, Seoul 04353, Republic of Korea (operator K-ETA address: 1-10 Yongsan-dong 4(sa)-ga; verify postal details directly)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>The New Sanno Hotel</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Commander, Navy Installations Command (CNIC) / US Forces Japan
+Phone: +81 (3) 3440-7871
+Source: https://www.thenewsanno.com/accommodations</description>
+      <address>4-12-20 Minami-Azabu, Minato-ku, Tokyo 106-0047, Japan</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Darby Casa Toscana - Army Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: USAG Italy (Camp Darby)
+Phone: +39 050 965 8950
+Source: https://italy.armymwr.com/programs/darby-casa-toscana-army-lodging</description>
+      <address>Building 202, Camp Darby, Tirrenia, Italy</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Okuma Beach Recreation Facility</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Air Force
+Installation: 18th Force Support Squadron (Kadena Air Base)
+Phone: +81 98 962 1991
+Hookups: Log cabins, studio beachfront villas, suites, and 50+ campground tent/pop-up sites with 100V power.
+Source: https://kadenafss.com/okuma-</description>
+      <address>Okuma, Kunigami-son, Kunigami-gun, Okinawa 905-1412, Japan</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Tama Hills Recreation Area</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Air Force
+Installation: 374th Force Support Squadron (Yokota Air Base)
+Phone: +81 (42) 377-7009
+Source: https://yokota374fss.com/tama/</description>
+      <address>3513 Okago, Inagi, Tokyo 206-0801, Japan</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Gateway Inns &amp; Suites Souda Bay</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NSA Souda Bay
+Phone: +30 28210 21601
+Source: https://ngis.dodlodging.net/propertys/Souda-Bay-NSA</description>
+      <address>NSA Souda Bay, Chania, Crete 73100, Greece (PSC 814 Box 1)</address>
+      <Point><coordinates>24.1497,35.5317,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Navy Gateway Inns &amp; Suites Rota</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Rota
+Phone: +34 956 82 1871
+Source: https://ngis.dodlodging.net/propertys/Rota-NS</description>
+      <address>Bldg. 39, Naval Station Rota, 11530 Rota, Cadiz, Spain</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Humphreys Army Lodging</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: US Army Garrison Humphreys
+Phone: +82 31 692 0825
+Source: https://army.dodlodging.net/propertys/Camp-Humphreys</description>
+      <address>Camp Humphreys, Buildings 121, 122 &amp; 123, USAG Humphreys, Pyeongtaek, Republic of Korea</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Tarague Beach Campsites &amp; Pavilions (Andersen AFB)</name>
+      <description>Type: MWR Tent Campground
+Branch: Air Force
+Installation: Andersen Air Force Base
+Phone: 671-366-5197
+Source: https://aafb.militarymwrguam.com/programs/7e84c6e9-19b2-42b4-abed-59a4edda7d5c</description>
+      <address>Tarague Beach, Andersen AFB, Yigo, Guam</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Orote Point MWR Beach Cottages</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Navy
+Installation: Naval Base Guam
+Source: https://jrm.cnic.navy.mil/Installations/Naval-Base-Guam/About/Installations/</description>
+      <address>Naval Base Guam, Guam</address>
+      <Point><coordinates>144.6467,13.4389,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Kelley Hotel</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: USAG Stuttgart
+Phone: +49 711 729 2815
+Source: https://stuttgart.armymwr.com/index.php/programs/kelley-hotel</description>
+      <address>Kelley Barracks, Building 3301, Stuttgart, Germany</address>
+      <Point><coordinates>9.176015,48.723184,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Lagerhof Inn</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: USAG Rheinland-Pfalz (Baumholder)
+Phone: +49 611 143 531 2900
+Source: https://baumholder.armymwr.com/programs/army-lodging</description>
+      <address>Smith Barracks, Building 8076, Baumholder 55774, Germany</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Gateway Inn</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: RAF Mildenhall
+Phone: +44 1638 54 2407
+Source: https://100fss.com/gateway-inn-lodging/</description>
+      <address>RAF Mildenhall, United Kingdom (official pages identify Buildings 464 and 459 for different lodging/front-desk functions; confirm the correct arrival building)</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Mountain View Lodge</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Aviano Air Base
+Phone: +39 0434 30 4040
+Source: https://af.dodlodging.net/propertys/aviano</description>
+      <address>Aviano Air Base, Italy</address>
+      <Point><coordinates>12.608518,46.031142,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Naples</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NSA Naples
+Phone: +39 081 813 3443
+Source: https://www.navy-lodge.com/naples</description>
+      <address>PSC 808 Box 30, FPO AE 09618-0003</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Sigonella</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Sigonella
+Phone: +39 095 713 0190
+Source: https://www.navy-lodge.com/sigonella</description>
+      <address>PSC 824 Box 07, FPO AE 09623-0001</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Sasebo</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: CFA Sasebo
+Phone: +81 956 50 3601
+Source: https://www.navy-lodge.com/sasebo</description>
+      <address>Building 1602, PSC 476 Box 30, FPO AP 96322</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Yokosuka</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: CFA Yokosuka
+Phone: +81 46 816 6708
+Source: https://www.navy-lodge.com/yokosuka</description>
+      <address>PSC 473 Box 4, FPO AP 96349-0001</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Carroll Lodge</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Camp Carroll
+Phone: +82 (0)503-363-2435
+Source: https://army.dodlodging.net/propertys/camp-carroll-lodging</description>
+      <address>Building S-100, Camp Carroll, Waegwan, Republic of Korea</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Edwards AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Edwards AFB
+Phone: (661) 275-2267
+Source: https://edwardsfss.com/outdoor-recreation/</description>
+      <address>Outdoor Recreation, Building 7211, 1000 Kincheloe Avenue, Edwards AFB, CA</address>
+      <Point><coordinates>-117.891,34.924,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Los Alamitos JFTB RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: JFTB Los Alamitos
+Phone: +1 (562) 795-2124
+Hookups: RVs must be self-contained with a working restroom and shower; the official page says campground facilities are not provided.
+Source: https://calguard.ca.gov/jftb_losalamitos/</description>
+      <address>4745 Yorktown Ave, Building 19, Los Alamitos, CA 90720</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Robbins FamCamp (Eglin AFB)</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Eglin AFB
+Phone: (850) 882-5058
+Hookups: Waterfront and inland full-hookup RV sites with 30/50 amp electric, water, and sewer.
+Source: https://eglinlife.com/outdoor-rec/famcamp/</description>
+      <address>Postl Point Rd, Eglin AFB, FL 32542</address>
+      <Point><coordinates>-86.536,30.463,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Hanscom AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Hanscom AFB
+Phone: 781-225-3953
+Hookups: Summer: RV and tent sites; winter: full-service RV sites. Exact hookups vary by site.
+Source: https://hanscomfss.com/famcamp/</description>
+      <address>499 South Road, Bedford, MA 01731</address>
+      <Point><coordinates>-71.282,42.459,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Westover ARB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Westover ARB
+Phone: +1 (413) 557-2192
+Hookups: RV sites with 30- or 50-amp hookups; multiple tent areas.
+Source: https://westover439fss.com/outdoor-recreation/</description>
+      <address>1 Recall Avenue, Building 5346, Westover ARB, Chicopee, MA</address>
+      <Point><coordinates>-72.534,42.193,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Kirtland AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Kirtland AFB
+Phone: (505) 651-7799
+Hookups: Full hookup sites available; hookup amperage and dimensions are not stated on the current FamCamp page.
+Source: https://kirtlandforcesupport.com/famcamp/</description>
+      <address>Building 24250 F Street, near Eubank Gate, Kirtland AFB, NM</address>
+      <Point><coordinates>-106.582,35.053,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>JBLM Lakeside Cabins</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: (253) 967-7744
+Source: https://jblm.armymwr.com/programs/travel-camp-and-cabins</description>
+      <address>Joint Base Lewis-McChord, Washington</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Bragg (Moon Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Bragg
+Phone: (910) 853-7618
+Source: https://www.ihg.com/armyhotels/content/us/en/installations</description>
+      <address>Building D-3601, Darby Loop, Fort Bragg, NC 28310</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Cavazos (Keith Ware Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Cavazos
+Phone: + 1-254-5328233
+Source: https://www.ihg.com/armyhotels/hotels/us/en/forthood/mfhdc/hoteldetail</description>
+      <address>Keith Ware Hall 36006 Wratten Drive (USPS PO Box C) Fort Hood, TX 76544</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Benning (Abrams Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Benning
+Phone: + 1-706-6890067
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortbenning/zybea/hoteldetail</description>
+      <address>Building 1670, 7350 Ingersoll Road (front desk) Fort Benning, GA 31905</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Jackson (Fort Jackson Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Jackson
+Phone: + 1-803-7829802
+Source: https://www.ihg.com/armyhotels/hotels/us/en/columbia/zykja/hoteldetail</description>
+      <address>Bldg. 7550, Cherbourg Street, Fort Jackson, SC 29207</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Gateway Inn (JBSA-Lackland)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: JBSA-Lackland
+Phone: (210) 671-4277
+Source: https://af.dodlodging.net/propertys/viewProperty.aspx?propertyID=349</description>
+      <address>1750 Femoyer St., Bldg. 10203, Lackland AFB, TX 78236</address>
+      <Point><coordinates>-98.62722,29.39334,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Wright-Patterson Inn</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Wright-Patterson AFB
+Phone: (937) 257-3451
+Source: https://af.dodlodging.net/propertys/Wright-Patterson-AFB</description>
+      <address>2439 Schlatter Dr., Bldg. 825, Area A, Wright-Patterson AFB, OH 45433</address>
+      <Point><coordinates>-84.0416550636292,39.806409633262,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Nellis Inn</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Nellis AFB
+Phone: (702) 652-2711
+Source: https://af.dodlodging.net/propertys/nellis-afb</description>
+      <address>5941 Fitzgerald Blvd., Bldg. 556, Nellis AFB, NV 89191</address>
+      <Point><coordinates>-115.04487991333,36.2425772087213,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Norfolk</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Norfolk
+Phone: (757) 489-2656
+Source: https://www.navy-lodge.com/Norfolk</description>
+      <address>7811 Hampton Blvd., Bldg. SDA-313, Naval Station Norfolk, Norfolk, VA 23505</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Gateway Inns &amp; Suites Naval Station Norfolk</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Norfolk
+Phone: (757) 394-9164
+Source: https://ngis.dodlodging.net/propertys/norfolk-ns</description>
+      <address>Wall Manor, Bldg. S-30, 1353 Gilbert St., Naval Station Norfolk, Norfolk, VA 23511</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge San Diego</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base San Diego
+Phone: (619) 234-6142
+Source: https://www.navy-lodge.com/San-Diego</description>
+      <address>Colton Ave., Bldg. 3526, Naval Base San Diego, San Diego, CA 92136</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps Camp Lejeune (Lejeune Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCB Camp Lejeune
+Phone: (910) 451-3041
+Source: https://installations.militaryonesource.mil/military-installation/camp-lejeune/housing/temporary-housing</description>
+      <address>Bldg. 896, Holcomb Boulevard, Camp Lejeune, NC 28547</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps Camp Pendleton (Pacific Views Lodge)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCB Camp Pendleton
+Phone: (760) 763-7805
+Source: https://pendleton.usmc-mccs.org/lodging/inns-of-the-corps/pacific-views</description>
+      <address>Bldg. 202870, Camp Pendleton, CA 92058</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Hill AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Hill AFB
+Phone: (801) 775-3250
+Source: https://hillfss.com/famcamp/</description>
+      <address>FamCamp Bldg. 564, Park Lane, Hill AFB, UT 84056</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Blanding RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Blanding Joint Training Center
+Phone: (904) 682-3104
+Source: https://fl.ng.mil/Contact-Us/Directory/</description>
+      <address>5629 SR 16 West, Bldg. 1530, Starke, FL 32091</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Gowen Field FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Gowen Field
+Phone: (986) 996-7002
+Hookups: Full-hookup sites with 30/50-amp electric (specific utility set to confirm)
+Source: https://www.idngmwr.com/rvcampstorage</description>
+      <address>4775 S. Ingalls St., Bldg. 710, Boise, ID 83705</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Campbell (Turner Guesthouse)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Campbell
+Phone: + 1-270-4392229
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-campbell/mfcaa/hoteldetail</description>
+      <address>82 Texas Avenue Fort Campbell, KY 42223-5118</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Bliss</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Bliss
+Phone: + 1-915-5657777
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-bliss/mfbla/hoteldetail</description>
+      <address>1744 Victory Avenue Fort Bliss, TX 79906</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Joint Base Lewis-McChord (Rainier Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: + 1-253-9640211
+Source: https://www.ihg.com/armyhotels/hotels/us/en/joint-base-lewis-mcchord/zylma/hoteldetail</description>
+      <address>Building 2107, Utah Avenue Joint Base Lewis-McChord, WA 98433</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps MCB Quantico (The Crossroads Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCB Quantico
+Phone: (703) 630-4444
+Source: https://quantico.usmc-mccs.org/lodging/inns-of-the-corps</description>
+      <address>3018 Russell Road, Bldg. 3018, Quantico, VA 22134</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Gateway Inns &amp; Suites Naval Base Guam</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base Guam
+Phone: (671) 339-5259
+Source: https://ngis.dodlodging.net/propertys/joint-region-marianas-nb-guam</description>
+      <address>Bldg. 2000, Chapel Road, U.S. Naval Base Guam, Santa Rita, Guam 96515</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Great Lakes</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Great Lakes
+Phone: (847) 689-1485
+Source: https://www.navy-lodge.com/Great-Lakes</description>
+      <address>2500 Meridian Dr., Great Lakes, IL 60088</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Osprey Inn (MCRD Parris Island)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCRD Parris Island
+Phone: 843-228-3959
+Source: https://southcarolina.usmc-mccs.org/recruit-families/travel-accommodations/osprey-inn</description>
+      <address>111 Mexico Street, Building 330, MCRD Parris Island, SC 29905</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Carson (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Carson
+Phone: + 1-719-3749158
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-carson/zysoa/hoteldetail</description>
+      <address>7222 Sheridan Avenue Building 7306 Fort Carson, CO 80913</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Travis AFB (Westwind Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Travis AFB
+Phone: (707) 424-8000
+Source: https://af.dodlodging.net/propertys/Travis-AFB</description>
+      <address>570 Travis Avenue, Bldg. 402, Travis AFB, CA 94535</address>
+      <Point><coordinates>-121.946268081665,38.2739014242757,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Stewart (Main Lodge)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Stewart
+Phone: + 1-912-3696962
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-stewart/zyfwa/hoteldetail</description>
+      <address>304 Coe Avenue Check-in Building 4951 Fort Stewart, GA 31315</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Drum (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Drum
+Phone: + 1-315-7737777
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-drum/zyumb/hoteldetail</description>
+      <address>9090 Mount Belvedere Fort Drum, NY 13603</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Riley (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Riley
+Phone: + 1-785-5603080
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-riley/mflyd/hoteldetail</description>
+      <address>6956 Leonard Avenue Fort Riley, KS 66442</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Leonard Wood (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leonard Wood
+Phone: + 1-573-5864800
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leonard-wood/mflwe/hoteldetail</description>
+      <address>Building 2020 4990 Nebraska Avenue Fort Leonard Wood, MO 65473</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Sill (Aultman Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Sill
+Phone: + 1-580-3554475
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sill/mfokb/hoteldetail</description>
+      <address>Aultman Hall 5676 Fergusson Road Fort Sill, OK 73503</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Knox (Newgarden Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Knox
+Phone: + 1-502-9431000
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-knox/mfkxa/hoteldetail</description>
+      <address>406 North Knox Street Building 1327 Fort Knox, KY 40121-7033</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Eisenhower (Griffith Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Eisenhower
+Phone: (706) 790-3676
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortgordon/mfgra/hoteldetail</description>
+      <address>250 Chamberlain Avenue, Fort Eisenhower, GA 30905-6007</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Belvoir (Knadle Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Belvoir
+Phone: + 1-703-7048300
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-belvoir/mfbva/hoteldetail</description>
+      <address>9775 Gaillard Road, Building 470 Fort Belvoir, VA 22060-5905</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Meade (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Meade
+Phone: + 1-410-6747700
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-meade/zyeab/hoteldetail</description>
+      <address>4690 Cooper Avenue Fort George G. Meade, MD 20755</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels JBSA-Fort Sam Houston</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: JBSA-Fort Sam Houston
+Phone: + 1-210-3572705
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sam-houston/mfsha/hoteldetail</description>
+      <address>3325 Letterman Road Fort Sam Houston, TX 78234</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Dover AFB (Eagle’s Rest Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Dover AFB
+Phone: (302) 677-2840
+Source: https://doverfss.com/eagles-rest-inn/</description>
+      <address>14th Street, Bldg. 800, Dover AFB, DE 19902</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns JB McGuire-Dix-Lakehurst</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: JB McGuire-Dix-Lakehurst
+Phone: (609) 754-4667
+Source: https://af.dodlodging.net/propertys/JBMDL---McGuire-Dix-Lakehurst-</description>
+      <address>Bldg. 2405, East Arnold Avenue, McGuire AFB, NJ 08641</address>
+      <Point><coordinates>-74.575884,40.036288,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns MacDill AFB (MacDill Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: MacDill AFB
+Phone: (813) 828-4259
+Source: https://macdillfss.com/macdill-inn-lodging/</description>
+      <address>7637 Bayshore Blvd., Bldg. 350, MacDill AFB, FL 33621</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Eglin AFB (Bayside Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Eglin AFB
+Phone: (850) 882-8761
+Source: https://af.dodlodging.net/propertys/Eglin-AFB</description>
+      <address>1008 Boatner Road, Bldg. 11001, Eglin AFB, FL 32542</address>
+      <Point><coordinates>-86.54496,30.45128,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Tinker AFB (Indian Hills Inn) — Permanently Closed</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Tinker AFB
+Source: https://www.tinker.af.mil/News/Article-Display/Article/3252697/tinker-lodging-to-close-last-weekend-for-reservations/</description>
+      <address>Tinker AFB, Oklahoma City, Oklahoma</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Offutt AFB (Offutt Inns)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Offutt AFB
+Phone: (402) 281-1292
+Source: https://af.dodlodging.net/propertys/offutt-afb</description>
+      <address>906 Sac Blvd., Bellevue, NE 68113</address>
+      <Point><coordinates>-95.9149360656738,41.1144087580488,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Jacksonville</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Jacksonville
+Phone: (904) 772-6000
+Source: https://www.navy-lodge.com/Jacksonville</description>
+      <address>6099 Mustin Road, Bldg. 802, Jacksonville, FL 32212</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Pensacola</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Pensacola
+Phone: (850) 456-8676
+Source: https://www.navy-lodge.com/Pensacola</description>
+      <address>3875 Radford Blvd., Bldg. 3875, Pensacola, FL 32508</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Pearl Harbor</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Joint Base Pearl Harbor-Hickam
+Phone: (808) 440-2290
+Source: https://www.navy-lodge.com/Hawaii</description>
+      <address>195 Ford Island Way, Bldg. 78, JBPHH, HI 96860</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Newport</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Newport
+Phone: (401) 849-4500
+Source: https://www.navy-lodge.com/Newport</description>
+      <address>1354 Whipple St., Newport, RI 02841</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Annapolis</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NSA Annapolis
+Phone: (410) 757-7900
+Source: https://www.navy-lodge.com/Annapolis</description>
+      <address>347 Kinkaid Road, Annapolis, MD 21402</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Bethesda</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NSA Bethesda
+Phone: (301) 654-1795
+Source: https://www.navy-lodge.com/Bethesda</description>
+      <address>8901 Wisconsin Avenue, Bldg. 52, Bethesda, MD 20814</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Coronado</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base Coronado
+Phone: (619) 435-0191
+Source: https://www.navy-lodge.com/North-Island</description>
+      <address>Rogers Road, Bldg. 1401-A, San Diego, CA 92135</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps Twentynine Palms (Mountain View)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCAGCC Twentynine Palms
+Phone: (760) 830-1054
+Source: https://29palms.usmc-mccs.org/lodging/inns-of-the-corps</description>
+      <address>Building 1088, Del Valle Road, Twentynine Palms, CA 92278</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps MCAS Miramar</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCAS Miramar
+Phone: (858) 271-7111
+Source: https://miramar.usmc-mccs.org/lodging/inns-of-the-corps-miramar</description>
+      <address>Bldg. 2515, MCAS Miramar, San Diego, CA 92145</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps MCAS Cherry Point (Cherry Point Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCAS Cherry Point
+Phone: (252) 466-5169
+Source: https://cherrypoint.usmc-mccs.org/lodging/marine-lodge-cherry-point-inn</description>
+      <address>Building 487, Madison Drive, MCAS Cherry Point, NC 28533</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Inns of the Corps MCAS Yuma</name>
+      <description>Type: DoD Hotel
+Branch: Marine Corps
+Installation: MCAS Yuma
+Phone: (928) 269-2262
+Source: https://yuma.usmc-mccs.org/lodging/inns-of-the-corps</description>
+      <address>Building 1088, MCAS Yuma, Yuma, AZ 85369</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Big Bear Recreation Facility (MCCS Miramar)</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Marine Corps
+Installation: Big Bear Recreation Facility
+Phone: (888) 409-7829
+Source: https://miramar.usmc-mccs.org/lodging/big-bear-recreation-facility</description>
+      <address>42499 Bristlecone Dr., Big Bear Lake, CA 92315</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp San Luis Obispo RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp San Luis Obispo
+Phone: (805) 594-6500
+Source: https://calguard.ca.gov/</description>
+      <address>10 Sonoma Avenue, Bldg. 738, San Luis Obispo, CA 93405</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Gregg-Adams (Holiday Inn Express)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Gregg-Adams
+Phone: + 1-804-7334100
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortlee/zylea/hoteldetail</description>
+      <address>2301 Lee Avenue Fort Lee, VA 23801</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Novosel (Holiday Inn Express)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Novosel
+Phone: + 1-334-5985216
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortrucker/mfkra/hoteldetail</description>
+      <address>Building 308 6th Avenue Fort Rucker, AL 36362-0129</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Johnson (Welch Magnolia Guest House)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Johnson
+Phone: + 1-337-5319000
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortpolk/mfpkb/hoteldetail</description>
+      <address>Magnolia House 7326 Utah Avenue Building 522 Fort Polk, LA 71459</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Huachuca</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Huachuca
+Phone: + 1-520-4589066
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-huachuca/mfhua/hoteldetail</description>
+      <address>Building 43083 Grierson Service Road Fort Huachuca, AZ 85613</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Landmark Inn Fort Irwin</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Irwin
+Phone: (760) 386-4040
+Source: https://ftirwin.landmarkinns.com/</description>
+      <address>39 Inner Loop Road, Fort Irwin, CA 92310</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Fort Leavenworth (Hoge Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leavenworth
+Phone: + 1-913-3641301
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leavenworth/mfvwa/hoteldetail</description>
+      <address>214 Grant Avenue Building 695 Fort Leavenworth, KS 66027</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Redstone Arsenal (Candlewood Suites)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Redstone Arsenal
+Phone: + 1-256-9247707
+Source: https://www.ihg.com/armyhotels/hotels/us/en/redstone-arsenal/zyrea/hoteldetail</description>
+      <address>3440 Aerobee Road Huntsville, AL 35808</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Joint Base Andrews (Presidential Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Joint Base Andrews
+Phone: (301) 909-8987
+Source: https://af.dodlodging.net/propertys/joint-base-andrews</description>
+      <address>1380 California Ave., Joint Base Andrews, MD 20762</address>
+      <Point><coordinates>-76.8845129013062,38.8113392260866,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Joint Base Lindsey Graham (Inns of Charleston)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Joint Base Lindsey Graham
+Phone: (843) 963-8000
+Source: https://af.dodlodging.net/propertys/JB---Charleston-AFB</description>
+      <address>Bldg. 362, Hill Blvd., Charleston AFB, SC 29404</address>
+      <Point><coordinates>-80.040556,32.898611,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Joint Base Langley-Eustis (Langley Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Joint Base Langley-Eustis
+Phone: (757) 764-4667
+Source: https://af.dodlodging.net/propertys/Joint-Base-Langley-Eustis</description>
+      <address>70 Nealy Ave., Bldg. 82, Langley AFB, VA 23665</address>
+      <Point><coordinates>-76.3536930084229,37.0968122536869,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Joint Base Elmendorf-Richardson (North Star Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Joint Base Elmendorf-Richardson
+Phone: (907) 552-2454
+Source: https://af.dodlodging.net/propertys/jb-elmendorf-richardson</description>
+      <address>7153 Fighter Dr., Joint Base Elmendorf-Richardson, AK 99506</address>
+      <Point><coordinates>-149.856262207031,61.2427435916794,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Scott AFB (Scott Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Scott AFB
+Phone: (618) 256-1844
+Source: https://af.dodlodging.net/propertys/scott-afb</description>
+      <address>460 West Winters St., Bldg. 1812, Scott AFB, IL 62225</address>
+      <Point><coordinates>-89.85245,38.5446405,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Barksdale AFB (Barksdale Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Barksdale AFB
+Phone: (318) 456-3091
+Source: https://af.dodlodging.net/propertys/Barksdale-Inn</description>
+      <address>555 Davis Ave. West, Barksdale AFB, LA 71110</address>
+      <Point><coordinates>-93.6749696731567,32.4992839742185,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Davis-Monthan AFB (The Heritage Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Davis-Monthan AFB
+Phone: (520) 228-3309
+Source: https://af.dodlodging.net/propertys/davis-monthan-afb</description>
+      <address>3230 W. Davenport St., Bldg. 2542, Davis-Monthan AFB, AZ 85707</address>
+      <Point><coordinates>-110.874967575073,32.1939907707205,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Pikes Peak Lodge (Peterson SFB)</name>
+      <description>Type: DoD Hotel
+Branch: Space Force
+Installation: Peterson SFB
+Phone: (719) 556-7851
+Source: https://af.dodlodging.net/propertys/Peterson-SFB</description>
+      <address>125 E. Stewart Ave., Bldg. 1042, Peterson SFB, CO 80914</address>
+      <Point><coordinates>-104.700121892302,38.8253795523496,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Buckley SFB (Bldg. 331)</name>
+      <description>Type: DoD Hotel
+Branch: Space Force
+Installation: Buckley SFB
+Phone: (720) 847-5899
+Source: https://af.dodlodging.net/propertys/Buckley-SFB</description>
+      <address>345 S. Beaver Creek St., Bldg. 331, Buckley SFB, CO 80011</address>
+      <Point><coordinates>-104.77188,39.71149,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Vandenberg Lodge (Vandenberg SFB)</name>
+      <description>Type: DoD Hotel
+Branch: Space Force
+Installation: Vandenberg SFB
+Phone: (805) 606-1844
+Source: https://af.dodlodging.net/propertys/Vandenberg-SFB</description>
+      <address>Bldg. 13005, Oregon Ave., Vandenberg SFB, CA 93437</address>
+      <Point><coordinates>-120.536327362061,34.7425646440717,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Space Coast Inn (Patrick SFB)</name>
+      <description>Type: DoD Hotel
+Branch: Space Force
+Installation: Patrick SFB
+Phone: (321) 494-5428
+Source: https://af.dodlodging.net/propertys/Patrick-SFB</description>
+      <address>820 Falcon Ave., Bldg. 720, Patrick SFB, FL 32925</address>
+      <Point><coordinates>-80.6025695800781,28.2457230888374,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Key West</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Key West
+Phone: (305) 292-7556
+Source: https://www.navy-lodge.com/Key-West</description>
+      <address>NAS Key West, Arthur Sawyer Road, Bldg. V-4114, Key West, FL 33040</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Mayport</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NS Mayport
+Phone: (904) 247-3964
+Source: https://www.navy-lodge.com/Mayport</description>
+      <address>NS Mayport, 1980 Baltimore Street, Mayport, FL 32228</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Whidbey Island</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Whidbey Island
+Phone: (360) 675-0633
+Source: https://www.navy-lodge.com/Whidbey-Island</description>
+      <address>NAS Whidbey Island, 760 Coral Sea Drive, Oak Harbor, WA 98278</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Kitsap (Bangor)</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base Kitsap
+Phone: (360) 779-9100
+Source: https://www.navy-lodge.com/Bangor</description>
+      <address>NAVBASE Kitsap, Trigger Avenue, Bldg. 2906, Silverdale, WA 98315</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Little Creek</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: JEB Little Creek-Fort Story
+Phone: (757) 464-6215
+Source: https://www.navy-lodge.com/Little-Creek-Fort-Story</description>
+      <address>JEB Little Creek-Fort Story, 1125 Gator Blvd., Bldg. 3335, Virginia Beach, VA 23459</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Oceana (Dam Neck)</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Oceana
+Phone: (757) 437-8100
+Source: https://www.navy-lodge.com/Oceana-Dam-Neck</description>
+      <address>NAS Oceana Dam Neck Annex, 1697 Regulus Avenue, Bldg. 226, Virginia Beach, VA 23461</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Port Hueneme (NB Ventura County)</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Base Ventura County
+Phone: (805) 985-2624
+Source: https://www.navy-lodge.com/Port-Hueneme</description>
+      <address>NB Ventura County, Addor Street, Bldg. 1172, Port Hueneme, CA 93043</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Monterey (NSA Monterey)</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NSA Monterey
+Phone: (831) 372-6133
+Source: https://www.navy-lodge.com/Monterey</description>
+      <address>NSA Monterey, 1100 Farragut Road, Naval Postgraduate School, Monterey, CA 93940</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Corpus Christi</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: NAS Corpus Christi
+Phone: (361) 939-6630
+Source: https://www.navy-lodge.com/Corpus-Christi</description>
+      <address>NAS Corpus Christi, 9604 Ocean Drive, Corpus Christi, TX 78418</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Ramstein AB (KMCC)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Ramstein Air Base
+Phone: +49 6371-47-4920
+Source: https://af.dodlodging.net/propertys/Ramstein-Inns-Ramstein</description>
+      <address>Bldg. 3336 (KMCC), Kisling Memorial Drive, Flugplatz Ramstein, Germany 66877</address>
+      <Point><coordinates>7.587476,49.444467,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Kadena AB (Shogun Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Kadena Air Base
+Phone: +81 98-962-1100
+Source: https://af.dodlodging.net/propertys/Kadena-AB</description>
+      <address>Bldg. 332, Beeson Ave., Kadena AB, Okinawa, Japan 904-0200</address>
+      <Point><coordinates>127.766014561057,26.3638470130946,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Yokota AB (Kanto Lodge)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Yokota Air Base
+Phone: +81 42-507-6533
+Source: https://af.dodlodging.net/propertys/Yokota-AB</description>
+      <address>Bldg. 15, Yokota Air Base, Fussa, Tokyo 197-0001, Japan</address>
+      <Point><coordinates>139.348182678223,35.7541746017415,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Misawa AB (Misawa Inn)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Misawa Air Base
+Phone: +81 176-66-1290
+Source: https://af.dodlodging.net/propertys/Misawa-AB-Japan</description>
+      <address>Misawa Air Base, Misawa, Aomori Prefecture, Japan</address>
+      <Point><coordinates>141.367481052876,40.7049122682786,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Air Force Inns Osan AB (Turumi Lodge)</name>
+      <description>Type: DoD Hotel
+Branch: Air Force
+Installation: Osan Air Base
+Phone: +82 (0) 505-784-1844
+Source: https://51fss.com/book-lodging/</description>
+      <address>Building 772, Osan Air Base, Republic of Korea</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Navy Lodge Rota</name>
+      <description>Type: DoD Hotel
+Branch: Navy
+Installation: Naval Station Rota
+Phone: +34 956-82-2643
+Source: https://www.navy-lodge.com/Rota</description>
+      <address>U.S. Naval Station Rota, PSC 819 Box 1, Rota, Cádiz, Spain</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels La Casita (Yuma Proving Ground)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Yuma Proving Ground
+Phone: +1 (928) 388-6200
+Source: https://www.ihg.com/armyhotels/hotels/us/en/yuma-proving-ground/mfyua/hoteldetail</description>
+      <address>Building 538 Halo Street, Yuma Proving Ground, AZ 85365; check-in at Candlewood Suites, Building 540 F Street.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Gibb Hall (Fort Hunter Liggett)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Hunter Liggett
+Phone: + 1-831-2633040
+Source: https://www.ihg.com/armyhotels/hotels/us/en/jolon/zyica/hoteldetail</description>
+      <address>128 Infantry Road Jolon, CA 93928</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 44420 (Fort Huachuca)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Huachuca
+Phone: + 1-520-2263800
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-huachuca/mfhuc/hoteldetail</description>
+      <address>1175 Smith Ave Building 44420 Ft Huachuca, AZ 85613</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 540 (Yuma Proving Ground)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Yuma Proving Ground
+Phone: + 1-928-3886200
+Source: https://www.ihg.com/armyhotels/hotels/us/en/yuma-proving-ground/mfyub/hoteldetail</description>
+      <address>Building 540 F Street Yuma Proving Ground, AZ 85365</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Buildings 1150 &amp; 1151 (Parks Reserve Forces Training Area)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Parks Reserve Forces Training Area
+Phone: + 1-925-5741004
+Source: https://www.ihg.com/armyhotels/hotels/us/en/dublin/zycpa/hoteldetail</description>
+      <address>Building 1151 12th Street Dublin, CA 94568</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Buildings 366 &amp; 367 (Presidio of Monterey)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Presidio of Monterey
+Phone: + 1-831-6451199
+Source: https://www.ihg.com/armyhotels/hotels/us/en/presidio-of-monterey/zypra/hoteldetail</description>
+      <address>366 Cabrillo Street Monterey, CA 93944</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Organ Mountains Inn - Historia (White Sands Missile Range)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: White Sands Missile Range
+Phone: + 1-575-2883220
+Source: https://www.ihg.com/armyhotels/hotels/us/en/white-sands-missile-range/mfwsa/hoteldetail</description>
+      <address>Building 501 Aberdeen Avenue White Sands Missile Range, NM 88002</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Desert Lodge (Dugway Proving Ground)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Dugway Proving Ground
+Phone: + 1-435-8316500
+Source: https://www.ihg.com/armyhotels/hotels/us/en/dugway/zydpa/hoteldetail</description>
+      <address>5233 Valdez Circle Dugway, UT 84022-5000</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building J0550 (Joint Base Lewis-McChord)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: + 1-253-3009200
+Source: https://www.ihg.com/armyhotels/hotels/us/en/joint-base-lewis-mcchord/zylmc/hoteldetail</description>
+      <address>Building J0550 Lincoln Blvd SW McChord Air Force Base, WA 98438</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Bronson Hall - Historia (Joint Base Lewis-McChord)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: + 1-253-9640211
+Source: https://www.ihg.com/armyhotels/hotels/us/en/joint-base-lwis-mcchord/zylmb/hoteldetail</description>
+      <address>1020 9th Division Road P.O. Box 33085 Joint Base Lewis McChord, WA 98433</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Buildings 600 Series (Joint Base Lewis-McChord)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Joint Base Lewis-McChord
+Phone: +1 (253) 300-9200
+Source: https://www.ihg.com/armyhotels/hotels/us/en/joint-base-lewis-mcchord/zylmd/hoteldetail</description>
+      <address>Buildings 423 and 600 Series, Joint Base Lewis-McChord; check-in at Candlewood Suites, Building JO5500, Lincoln Boulevard SW, JBLM Field.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Building 100-300 Series (Fort Novosel)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Novosel
+Phone: + 1-334-5985216
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortrucker/mfkrb/hoteldetail</description>
+      <address>5th Avenue &amp; Shamrock Street Check in at Building 308, 6th Avenue Fort Rucker, AL 36362-0129</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Gavin Hall (Fort Benning)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Benning
+Phone: + 1-706-6890067
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortbenning/zybeb/hoteldetail</description>
+      <address>7211 Ingersoll St Fort Benning, GA 31905</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 38300 (Fort Eisenhower)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Eisenhower
+Phone: + 1-762-2466100
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortgordon/mfgrd/hoteldetail</description>
+      <address>Building 38300 215 Avenue of the States Fort Gordon, GA 30905</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Griffith Hall (Fort Eisenhower)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Eisenhower
+Phone: + 1-706-7903676
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortgordon/mfgra/hoteldetail</description>
+      <address>250 Chamberlain Avenue Fort Gordon, GA 30905-6007</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Building 6007 (Hunter Army Airfield)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Hunter Army Airfield
+Phone: + 1-912-3551060
+Source: https://www.ihg.com/armyhotels/hotels/us/en/savannah/zyhga/hoteldetail</description>
+      <address>165 Duncan Drive Savannah, GA 31409</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels DVQs Buildings 6012 &amp; 6013 (Hunter Army Airfield)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Hunter Army Airfield
+Phone: +1 (912) 355-1060
+Source: https://www.ihg.com/armyhotels/hotels/us/en/hunter-army-airfield/zyhgb/hoteldetail</description>
+      <address>125 Duncan Drive, Savannah, GA 31409; check-in at Holiday Inn Express Building 6007, 165 Duncan Drive.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Wickam Inn (Fort Knox)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Knox
+Phone: + 1-502-9431000
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-knox/mfkxb/hoteldetail</description>
+      <address>7961 Wilson Road Building 7961 Fort Knox, KY 40121</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Craig &amp; Knierim Apartments (Fort Knox)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Knox
+Phone: + 1-502-9431000
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-knox/mfkxd/hoteldetail</description>
+      <address>1st Infantry Division Road Check in at Newgarden Inn Bldg 1327 Fort Knox, KY 40121</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Yeomans Hall - Historia (Fort Knox)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Knox
+Phone: + 1-502-9431000
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-knox/mfkxc/hoteldetail</description>
+      <address>1117 Sixth Avenue Check in at Newgarden Inn Bldg 1327 Fort Knox, KY 40121</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 2250 (Aberdeen Proving Ground)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Aberdeen Proving Ground
+Phone: + 1-667-3922020
+Source: https://www.ihg.com/armyhotels/hotels/us/en/aberdeen-proving-ground/zyapb/hoteldetail</description>
+      <address>6585 Lodging Lane Aberdeen Proving Ground, MD 21005</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 3705 (Fort Bragg)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Bragg
+Phone: + 1-910-8537618
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-bragg/zygge/hoteldetail</description>
+      <address>D-3705 Darby Loop Fort Bragg, NC 28310</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Normandy House &amp; Carolina Inn (Fort Bragg)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Bragg
+Phone: + 1-910-8537618
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortbragg/zyggd/hoteldetail</description>
+      <address>3801 Tomahawk Circle Fort Bragg, NC 28310</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels 5600 Series (Fort Sill)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Sill
+Phone: + 1-580-3554475
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sill/mfoka/hoteldetail</description>
+      <address>5692 Geronimo Road Check-in at 5676 Fergusson Rd. Fort Sill, OK 73503</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Comanche House - Historia (Fort Sill)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Sill
+Phone: + 1-580-3554475
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sill/mfoke/hoteldetail</description>
+      <address>460 Hamilton Road Check-in at 5676 Fergusson Road Fort Sill, OK 73503</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites East Building 10050 (Fort Jackson)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Jackson
+Phone: + 1-839-8957900
+Source: https://www.ihg.com/armyhotels/hotels/us/en/columbia/zykje/hoteldetail</description>
+      <address>10050 Cherbourg Street Columbia, SC 29207</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites West Building 10046 (Fort Jackson)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Jackson
+Phone: + 1-803-9735090
+Source: https://www.ihg.com/armyhotels/hotels/us/en/columbia/zykjd/hoteldetail</description>
+      <address>10046 Cherbourg Street Columbia, SC 29207</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Dozier Hall (Fort Jackson)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Jackson
+Phone: + 1-803-7829802
+Source: https://www.ihg.com/armyhotels/hotels/us/en/columbia/zykjb/hoteldetail</description>
+      <address>10300 Tank Hill Parkway Columbia, SC 29207</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 11193 (Fort Bliss)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Bliss
+Phone: + 1-915-8008870
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-bliss/mfbld/hoteldetail</description>
+      <address>11193 Duncan Street Fort Bliss, TX 79908</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 144 (Fort Cavazos)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Cavazos
+Phone: + 1-254-5328233
+Source: https://www.ihg.com/armyhotels/hotels/us/en/forthood/mfhdd/hoteldetail</description>
+      <address>Building 144 761st Tank Battalion Fort Hood, TX 76544</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Candlewood Suites Building 2426 (JBSA-Fort Sam Houston)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: JBSA-Fort Sam Houston
+Phone: + 1-210-3572705
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sam-houston/mfshd/hoteldetail</description>
+      <address>2800 Winfield Scott Road Fort Sam Houston, TX 78234</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Building 592 (JBSA-Fort Sam Houston)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: JBSA-Fort Sam Houston
+Phone: + 1-210-3572705
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sam-houston/mfshe/hoteldetail</description>
+      <address>3825 Dickman Rd. Fort Sam Houston, TX 78234</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Powless House (JBSA-Fort Sam Houston)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: JBSA-Fort Sam Houston
+Phone: + 1-210-3572705
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sam-houston/mfshb/hoteldetail</description>
+      <address>3298 Chambers Pass Fort Sam Houston, TX 78234</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Foulois House - Historia (JBSA-Fort Sam Houston)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: JBSA-Fort Sam Houston
+Phone: + 1-210-3572705
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-sam-houston/mfshc/hoteldetail</description>
+      <address>2473 Artillery Post Road 2800 Winfield Scott Road Fort Sam Houston, TX 78234</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Staybridge Suites Building 1208 (Fort Belvoir)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Belvoir
+Phone: + 1-703-8440303
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-belvoir/mfbvc/hoteldetail</description>
+      <address>9215 Woodbury Road Building 1208 Fort Belvoir, VA 22060</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels MacKintosh Buildings (Fort Gregg-Adams)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Gregg-Adams
+Phone: + 1-804-7334100
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fortlee/zyleb/hoteldetail</description>
+      <address>9050 Lee Avenue Fort Lee, VA 23801</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Wainwright Hall - Historia (Joint Base Myer-Henderson Hall)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Joint Base Myer-Henderson Hall
+Phone: + 1-703-6963576
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-myer/mfmyb/hoteldetail</description>
+      <address>318 Buffalo Soldier Avenue Fort Myer, VA 22211</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Otis &amp; Custer House - Historia (Fort Leavenworth)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leavenworth
+Phone: +1 (913) 364-1301
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leavenworth/mfvwb/hoteldetail</description>
+      <address>415–421 Kearney Avenue, Fort Leavenworth, KS 66027; IHG page gives check-in at 214 Grant Avenue and also instructs guests to check in at Hoge Hall, Building 695—confirm the correct desk before arrival.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Bacon &amp; Waters Hall - Historia (Fort Riley)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Riley
+Phone: + 1-785-5603080
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-riley/mflyb/hoteldetail</description>
+      <address>Bacon &amp; Waters 28 Arnold Avenue Fort Riley, KS 66442</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Foster Lodge (Fort Leonard Wood)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leonard Wood
+Phone: + 1-573-5864800
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leonard-wood/mflwa/hoteldetail</description>
+      <address>4964 MP Drive 4964 MP Drive Fort Leonard Wood, MO 65473</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Morelli Heights (Fort Leonard Wood)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leonard Wood
+Phone: + 1-573-5864800
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leonard-wood/mflwb/hoteldetail</description>
+      <address>3400 Nebraska Avenue Fort Leonard Wood, MO 65473</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Warrior Lodge (Fort Leonard Wood)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Leonard Wood
+Phone: +1 (573) 586-4800
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-leonard-wood/mflwc/hoteldetail</description>
+      <address>14090 Gate Street, Building 3240, Fort Leonard Wood, MO 65473; check-in at Holiday Inn Express, Building 2020, 4990 Nebraska Avenue.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Anderson Hall (Fort McCoy)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort McCoy
+Phone: + 1-608-3513033
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-mccoy/zyyma/hoteldetail</description>
+      <address>51 South O Street Fort McCoy, WI 54656</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Building 107 (Fort Hamilton)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Hamilton
+Phone: + 1-718-4392340
+Source: https://www.ihg.com/armyhotels/hotels/us/en/brooklyn/mfham/hoteldetail</description>
+      <address>107 Schum Avenue Brooklyn, NY 11252</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Beat Navy House - Historia (West Point)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: West Point
+Phone: + 1-845-4465943
+Source: https://www.ihg.com/armyhotels/hotels/us/en/west-point/zywpb/hoteldetail</description>
+      <address>109 Washington Road West Point, NY 10996</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Five Star Inn (West Point)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: West Point
+Phone: + 1-845-4465943
+Source: https://www.ihg.com/armyhotels/hotels/us/en/west-point/zywpa/hoteldetail</description>
+      <address>2113 New South Post Road West Point, NY 10996</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Carlisle Barracks - Historia (Carlisle Barracks)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Carlisle Barracks
+Phone: + 1-717-6013360
+Source: https://www.ihg.com/armyhotels/hotels/us/en/carlisle/zyjia/hoteldetail</description>
+      <address>Building 36, 36 Flowers Road Carlisle, PA 17013</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express Northern Lights Inn (Fort Wainwright)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Wainwright
+Phone: + 1-907-3700999
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-wainright/mfwak/hoteldetail</description>
+      <address>Building 3402 Santiago Avenue Fort Wainwright, AK 99703</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Building 228 (Tripler Army Medical Center)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Tripler Army Medical Center
+Phone: + 1-808-8392336
+Source: https://www.ihg.com/armyhotels/hotels/us/en/tripler-amc/mftrb/hoteldetail</description>
+      <address>1 Jarrett White Road Building 228 B Tripler AMC, HI 96859</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Building 719 (Fort Shafter)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Shafter
+Phone: +1 (808) 839-2336
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-shaforter/mftra/hoteldetail</description>
+      <address>719 Morton Drive, Fort Shafter, HI 96858; service-member/guest check-in at 1 Jarrett White Road, Building 228, Tripler AMC, Honolulu, HI 96859.</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>IHG Army Hotels Holiday Inn Express El Caney Lodge (Fort Buchanan)</name>
+      <description>Type: DoD Hotel
+Branch: Army
+Installation: Fort Buchanan
+Phone: + 1-787-7927977
+Source: https://www.ihg.com/armyhotels/hotels/us/en/fort-buchanan/mfbua/hoteldetail</description>
+      <address>Fort Buchanan, Puerto Rico</address>
+      
+    </Placemark>
+    <Placemark>
+      <name>Camp Roberts RV Park &amp; Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Roberts
+Phone: (805) 238-8312
+Hookups: Full-hookup sites have water, electricity and sewer. Dry sites are also available.
+Source: https://www.camprobertsmwr.org/recreation/rv-campgrounds</description>
+      <address>Building 6037, Camp Roberts, Paso Robles, CA 93451</address>
+      <Point><coordinates>-120.7421,35.7886,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>San Onofre Recreation Beach Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Marine Corps
+Installation: MCB Camp Pendleton
+Phone: (888) 409-7829
+Hookups: Beachfront RV pads, camping sites, and cottages; confirm hookup details when reserving.
+Source: https://pendleton.usmc-mccs.org/lodging/beach-cottages/san-onofre-beach</description>
+      <address>San Onofre Recreation Beach, MCB Camp Pendleton, CA 92055</address>
+      <Point><coordinates>-117.5653,33.3749,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Beale AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Beale AFB
+Phone: (530) 932-2655
+Hookups: 44 full-hookup RV sites (water, sewer, 20/30/50 amp electric), plus dry camping and tent sites.
+Source: https://bealefss.com/famcamp/</description>
+      <address>Bldg 26232, 220 Cedar Lane, Beale AFB, CA 95903</address>
+      <Point><coordinates>-121.4366,39.1361,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Maxwell AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Maxwell AFB
+Phone: (334) 318-8078
+Hookups: 71 level full-hookup RV sites with 20/30/50 amp electric, water, and sewer.
+Source: https://lifeatthemax.us/fam-camp/</description>
+      <address>Building 1161, 390 March Blvd, Maxwell AFB, AL 36112</address>
+      <Point><coordinates>-86.3658,32.3829,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Robins AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Robins AFB
+Phone: (478) 926-4500
+Hookups: Concrete pads with full hookups (20/30/50 amp electric, water, and sewer), picnic table, and fire pit.
+Source: https://robinsfss.com/famcamp/</description>
+      <address>Building 1305, Robins AFB, GA 31098</address>
+      <Point><coordinates>-83.5919,32.6401,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Parris Island RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Marine Corps
+Installation: MCRD Parris Island
+Phone: (843) 228-1519
+Hookups: Water, sewer and 20/30/50A electrical service. Showers and coin laundry are available.
+Source: https://southcarolina.usmc-mccs.org/lodging/parris-island-r-v-park</description>
+      <address>Building 1018, St. Mihiel Road, MCRD Parris Island, SC 29905</address>
+      <Point><coordinates>-80.6951,32.3338,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Altus AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Altus AFB
+Phone: (580) 481-7696
+Hookups: Confirm current RV hookups, site lengths, and stay limits with Altus Outdoor Recreation.
+Source: https://www.altusfss.com/</description>
+      <address>Bldg 418 (Check-in at Outdoor Rec, Bldg 343, 1st Street), Altus AFB, OK 73523</address>
+      <Point><coordinates>-99.2772,34.6595,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Goodfellow Recreation Camp (Lake Nasworthy)</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Goodfellow AFB
+Phone: (325) 944-1012
+Hookups: Full-service sites have electricity, water and sewer. Partial sites have electricity and water.
+Source: https://www.goodfellow.af.mil/Home/Business-Hours/</description>
+      <address>1950 S. Concho Drive, San Angelo, TX 76904</address>
+      <Point><coordinates>-100.4852,31.3863,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Laughlin AFB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Laughlin AFB
+Phone: (830) 298-5830
+Hookups: Pull-through sites have full hookups with 30A and 50A service.
+Source: https://www.laughlinfss.com/famcamp</description>
+      <address>Outdoor Recreation, 416 Liberty Drive, Laughlin AFB, TX 78843</address>
+      <Point><coordinates>-100.7779,29.3595,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camp Perry Lodging &amp; RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Perry Joint Training Center
+Phone: (888) 889-7010
+Hookups: Back-in sites have 30/50A electricity, water and sewer. The asphalt is 40 by 10 feet. Confirm fit for your vehicle.
+Source: https://cplcc.com/recreational-vehicle-camp/</description>
+      <address>1000 Lawrence Road, Building 600, Port Clinton, OH 43452</address>
+      <Point><coordinates>-83.0209,41.5359,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Lake Martin Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Maxwell AFB
+Phone: (334) 538-7437
+Hookups: 5 waterfront full-hookup RV sites + ~30 waterfront water/electric RV sites, plus cabins, rental trailers, cottage, and 10 tent sites.
+Source: https://lifeatthemax.us/lake-martin/</description>
+      <address>350 Air Force Road, Dadeville, AL 36853</address>
+      <Point><coordinates>-85.8597,32.7524,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Grassy Pond Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Moody AFB
+Phone: (229) 559-5840
+Hookups: Full-hookup RV sites (water, electric, sewer), plus tent sites, 2-BR cottages, and 3-BR cabins.
+Source: https://moody23fss.com/</description>
+      <address>5360 Grassy Pond Road, Lake Park, GA 31636</address>
+      <Point><coordinates>-83.2421,30.6596,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Dobbins ARB FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Dobbins ARB
+Phone: (678) 655-4870
+Hookups: Confirm current RV water/electric/sewer hookups and site availability with 94th FSS Outdoor Recreation.
+Source: https://dobbinslife.com/</description>
+      <address>Lake Circle, Bldg. 538/558, Dobbins ARB, Marietta, GA 30069</address>
+      <Point><coordinates>-84.5163,33.9146,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>MCLB Albany RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Marine Corps
+Installation: MCLB Albany
+Phone: (229) 639-5221
+Hookups: Confirm current RV hookup types and pad availability directly with MCCS Outdoor Adventures (Bldg. 7531).
+Source: https://albany.usmc-mccs.org/lodging/rv-park</description>
+      <address>Reisinger Cir (Check-in Bldg. 7531), MCLB Albany, Albany, GA 31705</address>
+      <Point><coordinates>-84.0699,31.5471,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Twilight Dunes RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Marine Corps
+Installation: MCAGCC Twentynine Palms
+Phone: (760) 401-5939
+Hookups: Full hookups (electric, water, and sewer).
+Source: https://29palms.usmc-mccs.org/lodging/twilight-dunes-rv-park</description>
+      <address>7941 Sunshine Peak Road, MCAGCC Twentynine Palms, CA 92278</address>
+      <Point><coordinates>-116.0586,34.2349,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Desert Rat RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Marine Corps
+Installation: MCLB Barstow
+Phone: (760) 577-6418
+Hookups: Water, sewer and 30/50A electrical hookups. Laundry is available.
+Source: https://barstow.usmc-mccs.org/lodging/oasis-rv-park-lodging</description>
+      <address>Building 185 (Oasis TLF / MCCS Office), MCLB Barstow, Barstow, CA 92311</address>
+      <Point><coordinates>-116.9532,34.8777,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Sheppard Recreation Annex at Lake Texoma</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Sheppard AFB
+Phone: (903) 523-4613
+Hookups: Full-hookup and water/electric RV sites (30/50 amp) plus 47 cabins.
+Source: https://82fss.com/</description>
+      <address>1030 SAFB Road, Whitesboro, TX 76273</address>
+      <Point><coordinates>-96.9125,33.8342,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Southwinds Marina at Lake Amistad</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Laughlin AFB
+Phone: (830) 775-7800
+Hookups: Confirm current RV hookup sites, cabin availability, and boat slip/rental options with 47th FSS Southwinds Marina.
+Source: https://www.laughlinfss.com/southwinds-marina</description>
+      <address>1522 Marina Access Rd, Del Rio, TX 78840</address>
+      <Point><coordinates>-101.0315,29.4765,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Birch Lake Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Eielson AFB
+Phone: (907) 669-2549
+Hookups: Camper pads have electrical hookups. The campground reports no working dump station.
+Source: https://eielsonforcesupport.com/</description>
+      <address>Milepost 305.2 Richardson Highway, Eielson AFB, AK 99702</address>
+      <Point><coordinates>-146.6786,64.3168,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Bear Lake FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Eielson AFB
+Phone: (907) 669-2537
+Hookups: Bear Lake lists water and power at camper sites and a shared dump station.
+Source: https://eielsonforcesupport.com/bear-lake-famcamp/</description>
+      <address>Transmitter Rd., Bldg. 474, Eielson AFB, AK 99702</address>
+      <Point><coordinates>-147.0942,64.6631,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>DeSoto RV Park &amp; Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Anniston Army Depot
+Phone: (256) 741-5448
+Hookups: Eleven lots with water, sewer, 20/30/50 amp electricity and Wi-Fi. Ask for the usable length of the assigned pad.
+Source: https://anniston.armymwr.com/directory/35/leisure-travel-and-tickets</description>
+      <address>7 Frankford Ave., Bldg. 74 (MWR), Anniston Army Depot, Anniston, AL 36201</address>
+      <Point><coordinates>-85.9685,33.6312,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Gila Bend FamCamp</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Gila Bend Air Force Auxiliary Field
+Phone: (623) 856-5211
+Hookups: Confirm current RV hookup availability and pad sizes with the Gila Bend AFAF Lodging Office.
+Source: https://www.luke.af.mil/</description>
+      <address>Bldg. 4300 (Desert Hideaway Inn), HC01 Box 14, Gila Bend AFAF, AZ 85337</address>
+      <Point><coordinates>-112.7192,32.8886,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Chaffee RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Fort Chaffee Joint Maneuver Training Center
+Phone: (479) 484-3508
+Hookups: 30A and 50A electrical connections are listed. Ask which service is available for your site.
+Source: https://arkansas.nationalguard.mil/Portals/29/JAN2026_Lodging_Brochure_pdf_1.pdf#page=1</description>
+      <address>Building 1317, Fort Smith Blvd, Fort Chaffee, AR 72905</address>
+      <Point><coordinates>-94.2947,35.3112,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Pine Bluff Arsenal Campsites</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army
+Installation: Pine Bluff Arsenal
+Phone: (870) 540-3778
+Hookups: Confirm current RV hookup availability and check-in location (Fitness Center / Outdoor Recreation) with Pine Bluff Arsenal MWR.
+Source: https://home.army.mil/pba/</description>
+      <address>10020 Kabrich Circle (MWR) / 16-310 Flemming Dr, Pine Bluff, AR 71602</address>
+      <Point><coordinates>-92.0884,34.3106,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Avon Park Outdoor Recreation Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Avon Park Air Force Range
+Phone: (863) 449-0138
+Hookups: Confirm current RV/primitive campground hookups and open range zones through Avon Park iSportsman before arrival.
+Source: https://avon.isportsman.net/</description>
+      <address>8005 County Road 64, Avon Park, FL 33825</address>
+      <Point><coordinates>-81.3693,27.6646,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Whitaker Place Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Atterbury
+Phone: (812) 526-1128
+Hookups: Confirm current RV hookup sites and seasonal water shutoff dates directly with Camp Atterbury MWR Lodging.
+Source: https://www.in.gov/indiana-national-guard/files/MWR-Campground-Rental-Agreement-checked-7-14-2025.pdf#page=5</description>
+      <address>Bldg. 338 / Lodging Bldg. 402, MWR, Camp Atterbury, Edinburgh, IN 46124</address>
+      <Point><coordinates>-86.0176,39.3489,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Twin Lakes Recreation Area</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Beauregard
+Phone: (318) 290-5669
+Hookups: RV sites have electricity, water and sewer. Tent camping is separate.
+Source: https://geauxguard.la.gov/installations/camp-beauregard/camp-beauregard-mwr/</description>
+      <address>Check-in: 302 F Street (Camp Beauregard Lodging), Pineville, LA 71360</address>
+      <Point><coordinates>-92.3452,31.4254,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Nantucket House (USCG Base Cape Cod MWR)</name>
+      <description>Type: MWR Cabin / Cottage
+Branch: Coast Guard
+Installation: Base Cape Cod
+Phone: (508) 968-6461
+Hookups: Not an RV park — furnished Coast Guard MWR seasonal vacation house units on Nantucket Island (typically mid-May through fall).
+Source: https://mwrcapecod.com/</description>
+      <address>Managed by Base Cape Cod MWR, 5204 Ent Street, Buzzards Bay, MA 02542 (Units on Nantucket Island, MA)</address>
+      <Point><coordinates>-70.0995,41.2835,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Alpena CRTC RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Alpena Combat Readiness Training Center
+Phone: (989) 354-6536
+Hookups: Alpena lists 26 sites, including 18 with power and water. Showers and restrooms are available. Confirm seasonal availability.
+Source: https://www.alpenacrtc.ang.af.mil/Media/Fact-Sheets/Display/Article/461178/facilities-services/</description>
+      <address>5884 A Street, Alpena, MI 49707</address>
+      <Point><coordinates>-83.5603,45.0781,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Lake Walker Family Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Shelby
+Phone: (601) 558-2397
+Hookups: Confirm current RV hookups, site availability, and billeting check-in procedures with Camp Shelby.
+Source: https://www.ng.ms.gov/</description>
+      <address>1001 Lee Avenue (Campground near 26th St), Camp Shelby, MS 39407</address>
+      <Point><coordinates>-89.2008,31.1862,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Fort Harrison RV Park</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Fort William Henry Harrison
+Phone: (406) 324-3355
+Hookups: Confirm current seasonal RV hookup availability and pad sizes with Fort Harrison Billeting (Bldg. 1011).
+Source: https://montanaguard.gov/</description>
+      <address>Building 1011, Sanananda Drive (Base: 1956 Mount Majo St), Fort Harrison, MT 59636</address>
+      <Point><coordinates>-112.1114,46.6188,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camp Ashland Recreation Area &amp; Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Ashland Training Site
+Phone: (402) 309-7267
+Hookups: Confirm current RV hookup sites and seasonal operating window with Camp Ashland Lodging.
+Source: https://ne.ng.mil/MWR/</description>
+      <address>220 County Road A, Bldg. 23, Ashland, NE 68003</address>
+      <Point><coordinates>-96.3642,41.0531,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Blackhawk RV Park (Camp Gruber)</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Gruber Training Center
+Phone: (572) 247-6060
+Hookups: Confirm current RV hookup types, power-box key check-in, and availability with Camp Gruber Billeting.
+Source: https://ok.ng.mil/Units/Camp-Gruber-Training-Center/Billeting/</description>
+      <address>Camp Gruber Billeting, P.O. Box 29 (State Hwy 10), Braggs, OK 74423</address>
+      <Point><coordinates>-95.1924,35.6894,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Kingsley Field Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Air Force
+Installation: Kingsley Field
+Phone: (541) 885-6609
+Hookups: Confirm current RV hookup availability and seasonal water/winterization dates directly with Kingsley Field services.
+Source: https://www.173fw.ang.af.mil/</description>
+      <address>302 Vandenberg Dr, Klamath Falls, OR 97603</address>
+      <Point><coordinates>-121.7332,42.1561,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Defense Supply Center Richmond MWR RV Camp</name>
+      <description>Type: FamCamp / RV Park
+Branch: DoD
+Installation: Defense Supply Center Richmond
+Phone: (804) 279-1091
+Hookups: 30/50A electricity and water are available. The campground lists a dump station. Confirm individual sewer connections.
+Source: https://www.defensemwr.com/richmond/</description>
+      <address>6090 Strathmore Road, Richmond, VA 23237</address>
+      <Point><coordinates>-77.4418,37.4192,0</coordinates></Point>
+    </Placemark>
+    <Placemark>
+      <name>Camp Murray Beach RV Park &amp; Campground</name>
+      <description>Type: FamCamp / RV Park
+Branch: Army National Guard
+Installation: Camp Murray
+Phone: (253) 584-5411
+Hookups: Confirm current RV hookup availability, seasonal dates, and site limits directly with Camp Murray Beach.
+Source: https://mil.wa.gov/</description>
+      <address>Camp Murray Beach, Camp Murray, Tillicum, WA 98492</address>
+      <Point><coordinates>-122.5621,47.1165,0</coordinates></Point>
+    </Placemark>
+  </Document>
+</kml>
